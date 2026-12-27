@@ -1,0 +1,1501 @@
+﻿Sales_Person,Country,Product,Date,Amount,Boxes_Shipped
+Aisha Khan,Germany,Mint Chip Choco,2022-01-01,7,392
+Kaine Padly,USA,99% Dark & Pure,2022-01-01,140,158
+Aisha Khan,India,Drinking Coco,2022-01-01,70,500
+Aisha Khan,Australia,Drinking Coco,2022-01-02,105,91
+Beverie Moffet,France,Peanut Butter Cubes,2022-01-02,35,251
+Priya Nair,USA,Mint Chip Choco,2022-01-02,7,81
+Oby Sorrel,Canada,Peanut Butter Cubes,2022-01-03,14,447
+Rohan Mehta,New Zealand,50% Dark Bites,2022-01-04,126,224
+Gunar Cockshoot,India,Milk Chocolate Bites,2022-01-05,175,520
+Priya Nair,USA,Spicy Special Slims,2022-01-05,42,182
+Mira Lawson,New Zealand,99% Dark & Pure,2022-01-06,42,508
+Rohan Mehta,UK,After Nines,2022-01-07,175,374
+Brien Boise,Germany,Caramel Stuffed Bars,2022-01-07,63,179
+Oby Sorrel,Canada,Caramel Stuffed Bars,2022-01-07,91,49
+Curtice Advani,France,Caramel Stuffed Bars,2022-01-07,70,537
+Daniel Foster,Germany,Mint Chip Choco,2022-01-08,35,409
+Jehu Rudeforth,UK,After Nines,2022-01-08,21,52
+Curtice Advani,New Zealand,Orange Choco,2022-01-09,7,525
+Kaine Padly,France,Orange Choco,2022-01-10,84,111
+Oliver Grant,India,Choco Coated Almonds,2022-01-12,14,25
+Jan Morforth,France,Almond Choco,2022-01-13,77,62
+Aisha Khan,New Zealand,99% Dark & Pure,2022-01-14,91,168
+Oby Sorrel,India,Orange Choco,2022-01-15,112,398
+Brien Boise,USA,Choco Coated Almonds,2022-01-16,91,268
+Daniel Foster,USA,Mint Chip Choco,2022-01-17,112,44
+Gunar Cockshoot,Germany,99% Dark & Pure,2022-01-17,7,301
+Jehu Rudeforth,USA,After Nines,2022-01-18,91,269
+Arlen Dacey,USA,Drinking Coco,2022-01-19,42,198
+Aisha Khan,France,99% Dark & Pure,2022-01-21,77,226
+Dotty Strutley,India,Hazelnut Crunch,2022-01-22,84,110
+Beverie Moffet,India,Almond Choco,2022-01-22,91,311
+Kelci Walkden,India,Choco Coated Almonds,2022-01-23,14,491
+Oby Sorrel,India,Orange Choco,2022-01-23,112,516
+Gunar Cockshoot,USA,After Nines,2022-01-24,70,452
+Beverie Moffet,Germany,Caramel Stuffed Bars,2022-01-25,63,91
+Mira Lawson,France,Orange Choco,2022-01-26,112,347
+Liam Carter,Canada,After Nines,2022-01-26,21,495
+Brien Boise,Canada,Milk Chocolate Bites,2022-01-26,56,293
+Dotty Strutley,Australia,99% Dark & Pure,2022-01-27,63,79
+Mira Lawson,New Zealand,Choco Coated Almonds,2022-01-27,63,179
+Jan Morforth,New Zealand,Almond Choco,2022-01-27,84,128
+Jehu Rudeforth,Australia,99% Dark & Pure,2022-01-27,63,61
+Kaine Padly,USA,Almond Choco,2022-01-28,28,347
+Daniel Foster,Germany,99% Dark & Pure,2022-01-29,210,362
+Liam Carter,Australia,Hazelnut Crunch,2022-01-30,210,459
+Kaine Padly,Canada,Smooth Silky Salty,2022-01-30,70,387
+Jehu Rudeforth,UK,Manuka Honey Choco,2022-01-30,49,446
+Dotty Strutley,Germany,Milk Chocolate Bites,2022-01-31,70,473
+Oliver Grant,USA,After Nines,2022-01-31,35,369
+Oliver Grant,New Zealand,Orange Choco,2022-01-31,70,470
+Jehu Rudeforth,France,Choco Coated Almonds,2022-01-31,84,510
+Mira Lawson,France,Classic Cocoa,2022-02-01,175,275
+Liam Carter,France,99% Dark & Pure,2022-02-02,42,223
+Rohan Mehta,New Zealand,Almond Choco,2022-02-02,112,342
+Dotty Strutley,Germany,Manuka Honey Choco,2022-02-02,21,236
+Curtice Advani,USA,50% Dark Bites,2022-02-03,112,92
+Rohan Mehta,UK,Manuka Honey Choco,2022-02-03,105,247
+Jan Morforth,UK,Caramel Stuffed Bars,2022-02-04,63,127
+Liam Carter,Australia,Mint Chip Choco,2022-02-04,14,388
+Arlen Dacey,Canada,Coconut Dream,2022-02-05,112,298
+Roddy Speechley,France,Orange Choco,2022-02-06,112,363
+Jehu Rudeforth,USA,Caramel Stuffed Bars,2022-02-06,84,408
+Oliver Grant,Germany,After Nines,2022-02-06,77,274
+Daniel Foster,USA,Mint Chip Choco,2022-02-06,112,466
+Priya Nair,Germany,Berry Fusion,2022-02-07,28,24
+Oliver Grant,Canada,Almond Choco,2022-02-07,35,310
+Dotty Strutley,UK,Caramel Stuffed Bars,2022-02-07,14,435
+Daniel Foster,Germany,Coconut Dream,2022-02-07,140,519
+Roddy Speechley,Canada,Choco Coated Almonds,2022-02-07,112,122
+Jan Morforth,France,Choco Coated Almonds,2022-02-08,28,260
+Brien Boise,USA,Almond Choco,2022-02-08,35,431
+Roddy Speechley,Canada,Coconut Dream,2022-02-09,140,487
+Mira Lawson,Canada,After Nines,2022-02-09,14,506
+Daniel Foster,France,Classic Cocoa,2022-02-10,70,521
+Jan Morforth,Canada,Caramel Stuffed Bars,2022-02-10,105,138
+Curtice Advani,France,Hazelnut Crunch,2022-02-10,140,182
+Roddy Speechley,New Zealand,50% Dark Bites,2022-02-11,7,431
+Dotty Strutley,India,Hazelnut Crunch,2022-02-12,63,398
+Dotty Strutley,USA,Berry Fusion,2022-02-12,91,504
+Priya Nair,UK,Mint Chip Choco,2022-02-13,210,463
+Jehu Rudeforth,USA,99% Dark & Pure,2022-02-14,28,146
+Curtice Advani,UK,Manuka Honey Choco,2022-02-14,105,479
+Roddy Speechley,India,Orange Choco,2022-02-14,140,60
+Roddy Speechley,India,Smooth Silky Salty,2022-02-14,49,129
+Rohan Mehta,New Zealand,Caramel Stuffed Bars,2022-02-15,77,214
+Mira Lawson,France,After Nines,2022-02-15,175,242
+Daniel Foster,Canada,Almond Choco,2022-02-17,35,203
+Oby Sorrel,France,99% Dark & Pure,2022-02-17,28,181
+Mira Lawson,New Zealand,Hazelnut Crunch,2022-02-17,70,338
+Arlen Dacey,Germany,Berry Fusion,2022-02-18,77,446
+Oby Sorrel,Germany,Hazelnut Crunch,2022-02-19,91,146
+Jan Morforth,USA,Spicy Special Slims,2022-02-19,42,520
+Mira Lawson,France,Milk Chocolate Bites,2022-02-19,42,443
+Oby Sorrel,Germany,Drinking Coco,2022-02-22,112,61
+Beverie Moffet,Australia,After Nines,2022-02-23,126,540
+Roddy Speechley,India,Smooth Silky Salty,2022-02-23,21,298
+Oliver Grant,India,Mint Chip Choco,2022-02-23,7,516
+Beverie Moffet,India,Smooth Silky Salty,2022-02-24,56,207
+Priya Nair,UK,Peanut Butter Cubes,2022-02-24,91,297
+Kaine Padly,Australia,Manuka Honey Choco,2022-02-24,42,313
+Kelci Walkden,Canada,Milk Chocolate Bites,2022-02-24,84,69
+Dotty Strutley,Australia,Peanut Butter Cubes,2022-02-25,112,117
+Kelci Walkden,New Zealand,Smooth Silky Salty,2022-02-25,42,495
+Beverie Moffet,Canada,Coconut Dream,2022-02-25,112,72
+Liam Carter,Australia,Berry Fusion,2022-02-26,56,304
+Arlen Dacey,UK,Orange Choco,2022-02-26,14,325
+Priya Nair,India,Berry Fusion,2022-02-26,105,487
+Jan Morforth,Germany,Peanut Butter Cubes,2022-02-26,28,77
+Jehu Rudeforth,Canada,Classic Cocoa,2022-02-26,77,102
+Jehu Rudeforth,Canada,50% Dark Bites,2022-02-26,21,436
+Oby Sorrel,India,50% Dark Bites,2022-02-26,42,185
+Aisha Khan,India,Peanut Butter Cubes,2022-02-27,70,538
+Roddy Speechley,USA,After Nines,2022-02-27,210,346
+Arlen Dacey,Germany,Orange Choco,2022-02-27,105,398
+Liam Carter,Germany,Caramel Stuffed Bars,2022-02-28,35,46
+Liam Carter,Australia,Choco Coated Almonds,2022-02-28,28,108
+Aisha Khan,New Zealand,Mint Chip Choco,2022-02-28,21,89
+Curtice Advani,UK,Hazelnut Crunch,2022-03-01,14,389
+Brien Boise,USA,50% Dark Bites,2022-03-03,112,147
+Arlen Dacey,India,Classic Cocoa,2022-03-03,28,148
+Mira Lawson,USA,Berry Fusion,2022-03-03,105,453
+Mira Lawson,USA,Spicy Special Slims,2022-03-04,28,485
+Daniel Foster,India,Smooth Silky Salty,2022-03-04,70,47
+Oliver Grant,India,Milk Chocolate Bites,2022-03-04,175,527
+Oby Sorrel,France,50% Dark Bites,2022-03-05,42,435
+Curtice Advani,India,Spicy Special Slims,2022-03-05,91,401
+Mira Lawson,Germany,Caramel Stuffed Bars,2022-03-05,14,284
+Oby Sorrel,France,Classic Cocoa,2022-03-06,7,547
+Beverie Moffet,Germany,Caramel Stuffed Bars,2022-03-06,91,352
+Dotty Strutley,USA,Caramel Stuffed Bars,2022-03-07,63,287
+Rohan Mehta,Germany,Caramel Stuffed Bars,2022-03-07,175,497
+Beverie Moffet,Germany,Manuka Honey Choco,2022-03-07,70,184
+Dotty Strutley,UK,Classic Cocoa,2022-03-07,56,245
+Roddy Speechley,USA,After Nines,2022-03-08,140,300
+Jan Morforth,UK,Choco Coated Almonds,2022-03-10,7,371
+Oby Sorrel,UK,Hazelnut Crunch,2022-03-10,14,270
+Jehu Rudeforth,Germany,Classic Cocoa,2022-03-10,91,353
+Daniel Foster,UK,Mint Chip Choco,2022-03-11,91,354
+Jehu Rudeforth,Australia,Hazelnut Crunch,2022-03-11,35,502
+Arlen Dacey,Australia,Choco Coated Almonds,2022-03-11,210,360
+Mira Lawson,Australia,After Nines,2022-03-11,77,442
+Rohan Mehta,New Zealand,50% Dark Bites,2022-03-11,126,157
+Mira Lawson,Australia,Orange Choco,2022-03-12,49,337
+Aisha Khan,Canada,99% Dark & Pure,2022-03-12,105,521
+Mira Lawson,USA,Spicy Special Slims,2022-03-13,56,318
+Oliver Grant,Australia,99% Dark & Pure,2022-03-13,91,513
+Kaine Padly,India,Coconut Dream,2022-03-15,7,502
+Arlen Dacey,Germany,Choco Coated Almonds,2022-03-16,77,329
+Dotty Strutley,Australia,Mint Chip Choco,2022-03-16,140,89
+Dotty Strutley,India,Almond Choco,2022-03-17,42,96
+Jan Morforth,France,Hazelnut Crunch,2022-03-17,14,78
+Neha Sharma,UK,Orange Choco,2022-03-17,35,331
+Jehu Rudeforth,Canada,Orange Choco,2022-03-17,21,149
+Beverie Moffet,India,Choco Coated Almonds,2022-03-18,35,128
+Daniel Foster,USA,Caramel Stuffed Bars,2022-03-18,91,102
+Mira Lawson,Canada,Berry Fusion,2022-03-18,42,51
+Roddy Speechley,UK,Drinking Coco,2022-03-19,210,171
+Priya Nair,New Zealand,Smooth Silky Salty,2022-03-19,175,35
+Neha Sharma,Australia,Choco Coated Almonds,2022-03-19,70,143
+Jehu Rudeforth,Germany,Berry Fusion,2022-03-19,63,397
+Jan Morforth,USA,Milk Chocolate Bites,2022-03-20,175,340
+Neha Sharma,India,Berry Fusion,2022-03-20,84,427
+Arlen Dacey,USA,After Nines,2022-03-20,126,220
+Gunar Cockshoot,France,Milk Chocolate Bites,2022-03-21,14,221
+Curtice Advani,Canada,Caramel Stuffed Bars,2022-03-21,42,110
+Arlen Dacey,France,Manuka Honey Choco,2022-03-22,126,239
+Rohan Mehta,Australia,Orange Choco,2022-03-22,63,347
+Mira Lawson,UK,Berry Fusion,2022-03-22,210,549
+Kaine Padly,Canada,Drinking Coco,2022-03-22,105,446
+Daniel Foster,USA,Orange Choco,2022-03-23,35,327
+Daniel Foster,Canada,Mint Chip Choco,2022-03-24,77,79
+Daniel Foster,France,Milk Chocolate Bites,2022-03-24,77,452
+Rohan Mehta,USA,Caramel Stuffed Bars,2022-03-27,210,485
+Mira Lawson,USA,After Nines,2022-03-28,56,310
+Curtice Advani,New Zealand,Classic Cocoa,2022-03-29,105,251
+Daniel Foster,New Zealand,Classic Cocoa,2022-03-29,35,151
+Gunar Cockshoot,France,Orange Choco,2022-03-29,77,427
+Liam Carter,USA,After Nines,2022-03-29,21,104
+Jan Morforth,France,Orange Choco,2022-03-30,126,452
+Rohan Mehta,France,Spicy Special Slims,2022-03-30,210,504
+Dotty Strutley,Canada,Peanut Butter Cubes,2022-03-31,175,317
+Gunar Cockshoot,Germany,Manuka Honey Choco,2022-04-01,105,199
+Priya Nair,Australia,Manuka Honey Choco,2022-04-02,42,70
+Oby Sorrel,New Zealand,Caramel Stuffed Bars,2022-04-02,84,326
+Roddy Speechley,USA,Drinking Coco,2022-04-03,84,184
+Roddy Speechley,France,Milk Chocolate Bites,2022-04-04,21,85
+Aisha Khan,Australia,Almond Choco,2022-04-04,105,484
+Jehu Rudeforth,New Zealand,Milk Chocolate Bites,2022-04-04,28,401
+Gunar Cockshoot,Germany,99% Dark & Pure,2022-04-04,7,365
+Beverie Moffet,UK,Smooth Silky Salty,2022-04-04,77,269
+Jan Morforth,France,Drinking Coco,2022-04-04,70,420
+Arlen Dacey,Australia,Spicy Special Slims,2022-04-05,77,359
+Daniel Foster,India,Classic Cocoa,2022-04-06,7,461
+Mira Lawson,Canada,Peanut Butter Cubes,2022-04-06,175,202
+Beverie Moffet,Australia,Berry Fusion,2022-04-06,7,223
+Curtice Advani,India,Milk Chocolate Bites,2022-04-06,126,512
+Priya Nair,New Zealand,Hazelnut Crunch,2022-04-06,70,496
+Beverie Moffet,USA,Mint Chip Choco,2022-04-06,42,540
+Liam Carter,India,Classic Cocoa,2022-04-07,77,343
+Oliver Grant,Germany,50% Dark Bites,2022-04-07,63,173
+Priya Nair,New Zealand,Orange Choco,2022-04-07,28,32
+Aisha Khan,Australia,Coconut Dream,2022-04-07,91,339
+Oliver Grant,UK,Smooth Silky Salty,2022-04-08,77,260
+Kaine Padly,UK,Orange Choco,2022-04-08,42,356
+Gunar Cockshoot,Australia,Mint Chip Choco,2022-04-10,70,103
+Oliver Grant,Canada,Milk Chocolate Bites,2022-04-10,63,363
+Rohan Mehta,Australia,Peanut Butter Cubes,2022-04-11,77,426
+Neha Sharma,UK,Berry Fusion,2022-04-12,49,216
+Brien Boise,USA,Berry Fusion,2022-04-13,21,380
+Beverie Moffet,Canada,Classic Cocoa,2022-04-15,77,297
+Kaine Padly,New Zealand,Peanut Butter Cubes,2022-04-16,210,276
+Oby Sorrel,New Zealand,Coconut Dream,2022-04-16,175,75
+Aisha Khan,USA,99% Dark & Pure,2022-04-16,210,339
+Beverie Moffet,Australia,Milk Chocolate Bites,2022-04-17,126,81
+Jan Morforth,Germany,Peanut Butter Cubes,2022-04-18,28,165
+Brien Boise,New Zealand,Spicy Special Slims,2022-04-18,84,180
+Dotty Strutley,Australia,Drinking Coco,2022-04-18,112,120
+Neha Sharma,New Zealand,50% Dark Bites,2022-04-19,175,372
+Rohan Mehta,Canada,Hazelnut Crunch,2022-04-19,35,465
+Oby Sorrel,India,After Nines,2022-04-20,49,278
+Brien Boise,Australia,Manuka Honey Choco,2022-04-20,112,438
+Oliver Grant,New Zealand,Berry Fusion,2022-04-20,70,368
+Rohan Mehta,India,Manuka Honey Choco,2022-04-21,84,432
+Kaine Padly,UK,Coconut Dream,2022-04-21,28,279
+Curtice Advani,Canada,Mint Chip Choco,2022-04-22,14,429
+Liam Carter,Australia,After Nines,2022-04-22,14,251
+Jan Morforth,UK,After Nines,2022-04-23,105,423
+Aisha Khan,India,Coconut Dream,2022-04-23,84,315
+Gunar Cockshoot,India,99% Dark & Pure,2022-04-23,84,263
+Oby Sorrel,New Zealand,Classic Cocoa,2022-04-24,14,539
+Kelci Walkden,France,Mint Chip Choco,2022-04-24,175,218
+Priya Nair,France,Milk Chocolate Bites,2022-04-24,42,371
+Priya Nair,France,Manuka Honey Choco,2022-04-24,126,212
+Gunar Cockshoot,Australia,99% Dark & Pure,2022-04-25,49,512
+Rohan Mehta,India,Orange Choco,2022-04-26,210,122
+Rohan Mehta,Germany,Drinking Coco,2022-04-26,84,215
+Roddy Speechley,France,Coconut Dream,2022-04-26,42,183
+Kaine Padly,Germany,99% Dark & Pure,2022-04-26,56,231
+Brien Boise,UK,Classic Cocoa,2022-04-28,112,94
+Arlen Dacey,France,After Nines,2022-04-28,56,60
+Roddy Speechley,Canada,Hazelnut Crunch,2022-04-28,126,492
+Daniel Foster,UK,Hazelnut Crunch,2022-04-29,84,516
+Kelci Walkden,India,Manuka Honey Choco,2022-04-29,14,131
+Mira Lawson,Australia,Manuka Honey Choco,2022-04-29,14,466
+Brien Boise,Canada,Orange Choco,2022-04-30,140,417
+Aisha Khan,USA,Classic Cocoa,2022-04-30,210,276
+Beverie Moffet,France,Peanut Butter Cubes,2022-04-30,140,476
+Roddy Speechley,France,50% Dark Bites,2022-05-01,140,299
+Arlen Dacey,USA,Drinking Coco,2022-05-01,70,321
+Jehu Rudeforth,Canada,Smooth Silky Salty,2022-05-02,175,225
+Curtice Advani,India,Orange Choco,2022-05-02,56,334
+Beverie Moffet,France,Classic Cocoa,2022-05-02,35,258
+Aisha Khan,UK,Mint Chip Choco,2022-05-03,56,548
+Oliver Grant,India,Spicy Special Slims,2022-05-03,49,515
+Gunar Cockshoot,India,99% Dark & Pure,2022-05-03,42,528
+Neha Sharma,India,Caramel Stuffed Bars,2022-05-04,49,66
+Curtice Advani,UK,Almond Choco,2022-05-04,14,332
+Neha Sharma,Canada,Caramel Stuffed Bars,2022-05-05,70,430
+Beverie Moffet,India,After Nines,2022-05-05,126,46
+Priya Nair,India,Hazelnut Crunch,2022-05-05,140,344
+Aisha Khan,France,Coconut Dream,2022-05-05,84,549
+Kelci Walkden,Canada,Berry Fusion,2022-05-05,105,234
+Arlen Dacey,Australia,Classic Cocoa,2022-05-05,42,311
+Gunar Cockshoot,Australia,Mint Chip Choco,2022-05-05,70,34
+Roddy Speechley,New Zealand,Hazelnut Crunch,2022-05-06,42,475
+Beverie Moffet,India,Peanut Butter Cubes,2022-05-09,105,134
+Neha Sharma,Australia,Peanut Butter Cubes,2022-05-09,175,232
+Rohan Mehta,New Zealand,Peanut Butter Cubes,2022-05-10,126,479
+Oliver Grant,India,Orange Choco,2022-05-12,105,534
+Oby Sorrel,Germany,Caramel Stuffed Bars,2022-05-12,140,413
+Liam Carter,New Zealand,50% Dark Bites,2022-05-13,175,405
+Oby Sorrel,Germany,Berry Fusion,2022-05-13,210,333
+Dotty Strutley,India,Caramel Stuffed Bars,2022-05-14,14,42
+Oliver Grant,UK,Classic Cocoa,2022-05-14,175,357
+Brien Boise,USA,99% Dark & Pure,2022-05-14,77,497
+Jan Morforth,France,Caramel Stuffed Bars,2022-05-15,21,29
+Kaine Padly,Canada,Classic Cocoa,2022-05-17,77,199
+Kelci Walkden,New Zealand,Choco Coated Almonds,2022-05-18,175,179
+Jehu Rudeforth,USA,Hazelnut Crunch,2022-05-18,140,380
+Aisha Khan,France,Manuka Honey Choco,2022-05-18,49,135
+Rohan Mehta,UK,Manuka Honey Choco,2022-05-19,35,155
+Priya Nair,Australia,Drinking Coco,2022-05-20,63,227
+Mira Lawson,USA,Orange Choco,2022-05-20,70,402
+Kaine Padly,USA,Coconut Dream,2022-05-21,35,500
+Mira Lawson,India,Orange Choco,2022-05-21,21,28
+Rohan Mehta,Australia,Berry Fusion,2022-05-21,56,39
+Arlen Dacey,France,50% Dark Bites,2022-05-21,49,175
+Curtice Advani,New Zealand,Orange Choco,2022-05-21,7,243
+Kaine Padly,UK,Orange Choco,2022-05-21,70,466
+Rohan Mehta,Germany,Milk Chocolate Bites,2022-05-22,112,548
+Jan Morforth,India,Milk Chocolate Bites,2022-05-22,35,181
+Dotty Strutley,Australia,Classic Cocoa,2022-05-22,28,509
+Roddy Speechley,Australia,Almond Choco,2022-05-22,35,239
+Oby Sorrel,New Zealand,Milk Chocolate Bites,2022-05-23,14,50
+Curtice Advani,USA,Peanut Butter Cubes,2022-05-24,56,311
+Oby Sorrel,Germany,Drinking Coco,2022-05-24,105,342
+Daniel Foster,Canada,After Nines,2022-05-24,7,287
+Oliver Grant,France,Mint Chip Choco,2022-05-24,175,80
+Rohan Mehta,India,Manuka Honey Choco,2022-05-24,112,275
+Rohan Mehta,India,Drinking Coco,2022-05-25,175,188
+Jan Morforth,Australia,Mint Chip Choco,2022-05-25,21,338
+Rohan Mehta,Canada,Manuka Honey Choco,2022-05-26,91,143
+Kelci Walkden,New Zealand,Smooth Silky Salty,2022-05-26,56,442
+Neha Sharma,USA,Milk Chocolate Bites,2022-05-26,91,482
+Brien Boise,India,After Nines,2022-05-26,63,218
+Liam Carter,France,Smooth Silky Salty,2022-05-27,35,88
+Neha Sharma,Germany,Peanut Butter Cubes,2022-05-27,35,51
+Kelci Walkden,India,After Nines,2022-05-27,175,289
+Gunar Cockshoot,India,Berry Fusion,2022-05-28,70,401
+Daniel Foster,Germany,Orange Choco,2022-05-28,21,160
+Beverie Moffet,France,Mint Chip Choco,2022-05-29,91,402
+Gunar Cockshoot,USA,Classic Cocoa,2022-05-30,210,447
+Kelci Walkden,Australia,Mint Chip Choco,2022-05-30,35,97
+Dotty Strutley,France,Orange Choco,2022-05-30,84,187
+Rohan Mehta,Germany,Peanut Butter Cubes,2022-05-31,21,83
+Roddy Speechley,France,Classic Cocoa,2022-05-31,70,419
+Priya Nair,New Zealand,Choco Coated Almonds,2022-05-31,63,521
+Neha Sharma,India,Choco Coated Almonds,2022-06-01,140,393
+Brien Boise,USA,Choco Coated Almonds,2022-06-02,7,546
+Liam Carter,India,Caramel Stuffed Bars,2022-06-02,77,186
+Dotty Strutley,Australia,Smooth Silky Salty,2022-06-02,63,149
+Kaine Padly,Australia,50% Dark Bites,2022-06-02,126,441
+Beverie Moffet,UK,After Nines,2022-06-03,70,495
+Brien Boise,India,Drinking Coco,2022-06-03,28,255
+Aisha Khan,New Zealand,Smooth Silky Salty,2022-06-04,112,488
+Arlen Dacey,India,Classic Cocoa,2022-06-06,140,20
+Jan Morforth,New Zealand,Peanut Butter Cubes,2022-06-06,140,524
+Kelci Walkden,USA,Coconut Dream,2022-06-07,28,314
+Beverie Moffet,USA,Spicy Special Slims,2022-06-08,14,82
+Rohan Mehta,USA,Manuka Honey Choco,2022-06-08,175,453
+Aisha Khan,Australia,Spicy Special Slims,2022-06-08,175,136
+Jehu Rudeforth,USA,Choco Coated Almonds,2022-06-08,140,58
+Oby Sorrel,New Zealand,Peanut Butter Cubes,2022-06-09,126,26
+Oliver Grant,Canada,Almond Choco,2022-06-09,210,87
+Gunar Cockshoot,Canada,50% Dark Bites,2022-06-09,126,316
+Oby Sorrel,India,Classic Cocoa,2022-06-10,105,509
+Gunar Cockshoot,Canada,Drinking Coco,2022-06-10,84,329
+Gunar Cockshoot,Germany,Hazelnut Crunch,2022-06-10,126,318
+Gunar Cockshoot,France,Peanut Butter Cubes,2022-06-11,7,27
+Oby Sorrel,Germany,Smooth Silky Salty,2022-06-13,126,247
+Kelci Walkden,India,99% Dark & Pure,2022-06-13,63,304
+Brien Boise,India,Coconut Dream,2022-06-13,84,61
+Priya Nair,Canada,Milk Chocolate Bites,2022-06-14,14,300
+Jan Morforth,India,Hazelnut Crunch,2022-06-15,210,388
+Jan Morforth,Australia,Coconut Dream,2022-06-15,84,468
+Priya Nair,Germany,Classic Cocoa,2022-06-15,7,134
+Arlen Dacey,Canada,Spicy Special Slims,2022-06-16,63,93
+Neha Sharma,Australia,Almond Choco,2022-06-16,175,359
+Priya Nair,France,Caramel Stuffed Bars,2022-06-18,105,143
+Rohan Mehta,UK,Almond Choco,2022-06-18,14,174
+Priya Nair,India,Classic Cocoa,2022-06-19,7,423
+Curtice Advani,New Zealand,Berry Fusion,2022-06-19,63,236
+Rohan Mehta,USA,Milk Chocolate Bites,2022-06-21,70,515
+Liam Carter,New Zealand,Mint Chip Choco,2022-06-21,70,130
+Dotty Strutley,France,Peanut Butter Cubes,2022-06-21,56,407
+Beverie Moffet,Australia,Orange Choco,2022-06-21,14,453
+Jehu Rudeforth,UK,50% Dark Bites,2022-06-21,70,486
+Priya Nair,France,Classic Cocoa,2022-06-22,140,135
+Oby Sorrel,Canada,Smooth Silky Salty,2022-06-23,91,281
+Aisha Khan,Germany,Orange Choco,2022-06-24,56,52
+Dotty Strutley,India,Mint Chip Choco,2022-06-24,35,203
+Jehu Rudeforth,USA,Drinking Coco,2022-06-25,105,389
+Beverie Moffet,India,Coconut Dream,2022-06-27,28,445
+Priya Nair,Canada,Classic Cocoa,2022-06-27,84,290
+Oliver Grant,Canada,After Nines,2022-06-28,210,199
+Daniel Foster,France,Manuka Honey Choco,2022-06-29,42,466
+Dotty Strutley,France,Peanut Butter Cubes,2022-06-29,77,38
+Kelci Walkden,Australia,Coconut Dream,2022-06-29,42,53
+Rohan Mehta,India,Smooth Silky Salty,2022-06-29,91,527
+Beverie Moffet,Canada,Caramel Stuffed Bars,2022-06-29,126,505
+Rohan Mehta,France,Orange Choco,2022-06-30,140,343
+Aisha Khan,USA,Classic Cocoa,2022-06-30,126,496
+Kelci Walkden,New Zealand,99% Dark & Pure,2022-06-30,35,408
+Daniel Foster,France,Hazelnut Crunch,2022-07-01,210,350
+Jehu Rudeforth,India,Mint Chip Choco,2022-07-01,140,142
+Aisha Khan,New Zealand,50% Dark Bites,2022-07-02,140,223
+Kelci Walkden,New Zealand,After Nines,2022-07-02,63,437
+Jehu Rudeforth,USA,Milk Chocolate Bites,2022-07-03,126,149
+Dotty Strutley,Canada,Berry Fusion,2022-07-03,126,526
+Rohan Mehta,India,99% Dark & Pure,2022-07-04,70,288
+Arlen Dacey,Germany,Milk Chocolate Bites,2022-07-05,49,546
+Liam Carter,India,Hazelnut Crunch,2022-07-05,14,440
+Brien Boise,India,Mint Chip Choco,2022-07-06,56,139
+Oby Sorrel,Germany,Almond Choco,2022-07-07,112,298
+Beverie Moffet,France,Spicy Special Slims,2022-07-07,56,267
+Beverie Moffet,UK,Caramel Stuffed Bars,2022-07-08,84,171
+Gunar Cockshoot,Canada,99% Dark & Pure,2022-07-08,21,386
+Jehu Rudeforth,USA,Choco Coated Almonds,2022-07-09,105,38
+Gunar Cockshoot,USA,After Nines,2022-07-09,56,256
+Rohan Mehta,UK,Coconut Dream,2022-07-10,56,533
+Oby Sorrel,USA,Manuka Honey Choco,2022-07-10,35,468
+Beverie Moffet,France,Classic Cocoa,2022-07-10,7,60
+Jan Morforth,UK,99% Dark & Pure,2022-07-10,70,129
+Daniel Foster,New Zealand,Caramel Stuffed Bars,2022-07-12,210,482
+Priya Nair,New Zealand,Peanut Butter Cubes,2022-07-12,91,203
+Oby Sorrel,Germany,Spicy Special Slims,2022-07-12,112,215
+Mira Lawson,USA,Smooth Silky Salty,2022-07-13,56,526
+Rohan Mehta,Germany,Almond Choco,2022-07-13,56,187
+Oby Sorrel,New Zealand,Milk Chocolate Bites,2022-07-14,84,453
+Brien Boise,France,Berry Fusion,2022-07-14,112,530
+Aisha Khan,France,Classic Cocoa,2022-07-14,35,309
+Oby Sorrel,France,After Nines,2022-07-14,49,426
+Neha Sharma,India,Classic Cocoa,2022-07-14,84,351
+Liam Carter,India,Classic Cocoa,2022-07-15,63,28
+Kelci Walkden,Germany,99% Dark & Pure,2022-07-16,28,274
+Oby Sorrel,New Zealand,Drinking Coco,2022-07-16,175,539
+Rohan Mehta,Germany,Mint Chip Choco,2022-07-16,210,328
+Oliver Grant,Germany,Drinking Coco,2022-07-16,77,459
+Jehu Rudeforth,Australia,Choco Coated Almonds,2022-07-16,42,191
+Gunar Cockshoot,USA,Classic Cocoa,2022-07-16,112,22
+Gunar Cockshoot,Australia,Coconut Dream,2022-07-17,91,84
+Priya Nair,UK,After Nines,2022-07-17,7,307
+Gunar Cockshoot,Germany,Drinking Coco,2022-07-17,35,276
+Gunar Cockshoot,New Zealand,99% Dark & Pure,2022-07-18,112,140
+Arlen Dacey,Canada,Orange Choco,2022-07-18,56,125
+Neha Sharma,Canada,Smooth Silky Salty,2022-07-19,7,223
+Gunar Cockshoot,New Zealand,Classic Cocoa,2022-07-20,112,109
+Brien Boise,Canada,50% Dark Bites,2022-07-21,21,119
+Priya Nair,India,Peanut Butter Cubes,2022-07-22,77,145
+Jan Morforth,India,After Nines,2022-07-22,63,198
+Liam Carter,Germany,Berry Fusion,2022-07-23,14,66
+Mira Lawson,France,Choco Coated Almonds,2022-07-23,56,410
+Dotty Strutley,Australia,Almond Choco,2022-07-23,28,258
+Rohan Mehta,Germany,Manuka Honey Choco,2022-07-24,140,484
+Priya Nair,Canada,50% Dark Bites,2022-07-24,56,248
+Gunar Cockshoot,India,After Nines,2022-07-24,35,504
+Arlen Dacey,India,Peanut Butter Cubes,2022-07-24,28,75
+Jan Morforth,Canada,Peanut Butter Cubes,2022-07-24,28,181
+Jehu Rudeforth,France,Berry Fusion,2022-07-26,7,514
+Oliver Grant,USA,Classic Cocoa,2022-07-26,63,160
+Priya Nair,Australia,Almond Choco,2022-07-27,49,333
+Neha Sharma,India,Mint Chip Choco,2022-07-27,77,472
+Kelci Walkden,India,50% Dark Bites,2022-07-28,112,516
+Oliver Grant,Germany,Peanut Butter Cubes,2022-07-30,35,44
+Kaine Padly,Canada,Classic Cocoa,2022-07-31,63,192
+Liam Carter,Australia,50% Dark Bites,2022-07-31,49,448
+Roddy Speechley,USA,Berry Fusion,2022-07-31,112,441
+Liam Carter,Germany,Milk Chocolate Bites,2022-08-01,14,361
+Neha Sharma,India,Almond Choco,2022-08-01,21,326
+Daniel Foster,Canada,After Nines,2022-08-01,7,33
+Daniel Foster,Australia,Berry Fusion,2022-08-03,210,499
+Liam Carter,USA,Drinking Coco,2022-08-03,35,202
+Neha Sharma,India,Milk Chocolate Bites,2022-08-04,7,269
+Roddy Speechley,USA,50% Dark Bites,2022-08-05,77,142
+Priya Nair,Canada,Caramel Stuffed Bars,2022-08-05,91,304
+Oliver Grant,Australia,50% Dark Bites,2022-08-05,91,402
+Roddy Speechley,France,After Nines,2022-08-06,28,378
+Arlen Dacey,USA,Caramel Stuffed Bars,2022-08-06,63,302
+Mira Lawson,UK,Mint Chip Choco,2022-08-07,91,22
+Jehu Rudeforth,USA,Berry Fusion,2022-08-07,77,183
+Oby Sorrel,Canada,Caramel Stuffed Bars,2022-08-07,42,35
+Dotty Strutley,France,Spicy Special Slims,2022-08-08,56,160
+Dotty Strutley,India,Peanut Butter Cubes,2022-08-09,56,384
+Roddy Speechley,Germany,Choco Coated Almonds,2022-08-09,70,263
+Aisha Khan,New Zealand,Drinking Coco,2022-08-09,105,133
+Dotty Strutley,New Zealand,Peanut Butter Cubes,2022-08-09,91,119
+Kaine Padly,Australia,Hazelnut Crunch,2022-08-10,14,125
+Dotty Strutley,Germany,50% Dark Bites,2022-08-11,126,400
+Roddy Speechley,Canada,50% Dark Bites,2022-08-12,56,112
+Rohan Mehta,USA,Coconut Dream,2022-08-12,28,195
+Priya Nair,Australia,Manuka Honey Choco,2022-08-13,14,218
+Daniel Foster,Australia,Peanut Butter Cubes,2022-08-13,63,398
+Gunar Cockshoot,Australia,After Nines,2022-08-13,112,238
+Jehu Rudeforth,France,Coconut Dream,2022-08-14,14,466
+Jan Morforth,UK,Manuka Honey Choco,2022-08-14,56,315
+Mira Lawson,UK,99% Dark & Pure,2022-08-14,49,328
+Jan Morforth,India,Mint Chip Choco,2022-08-14,210,255
+Jehu Rudeforth,USA,Drinking Coco,2022-08-14,14,88
+Rohan Mehta,USA,Drinking Coco,2022-08-15,35,359
+Aisha Khan,Australia,Hazelnut Crunch,2022-08-16,84,420
+Priya Nair,Canada,Classic Cocoa,2022-08-17,126,392
+Neha Sharma,USA,Orange Choco,2022-08-17,112,533
+Kelci Walkden,USA,Manuka Honey Choco,2022-08-18,105,405
+Gunar Cockshoot,Canada,Choco Coated Almonds,2022-08-18,77,169
+Beverie Moffet,India,99% Dark & Pure,2022-08-19,14,270
+Jan Morforth,USA,Spicy Special Slims,2022-08-19,126,344
+Arlen Dacey,Australia,Spicy Special Slims,2022-08-19,70,479
+Liam Carter,New Zealand,Choco Coated Almonds,2022-08-20,210,364
+Mira Lawson,Canada,Peanut Butter Cubes,2022-08-20,91,34
+Arlen Dacey,India,50% Dark Bites,2022-08-21,7,149
+Daniel Foster,Canada,50% Dark Bites,2022-08-21,14,171
+Curtice Advani,India,Spicy Special Slims,2022-08-22,7,536
+Aisha Khan,UK,Smooth Silky Salty,2022-08-22,7,270
+Rohan Mehta,New Zealand,Caramel Stuffed Bars,2022-08-22,28,497
+Oby Sorrel,Australia,Milk Chocolate Bites,2022-08-22,49,404
+Daniel Foster,Germany,Drinking Coco,2022-08-23,210,120
+Priya Nair,India,Choco Coated Almonds,2022-08-24,49,540
+Beverie Moffet,France,Manuka Honey Choco,2022-08-24,14,96
+Neha Sharma,UK,Hazelnut Crunch,2022-08-24,140,364
+Oliver Grant,Germany,Spicy Special Slims,2022-08-25,49,274
+Mira Lawson,New Zealand,Caramel Stuffed Bars,2022-08-25,126,110
+Kaine Padly,UK,Milk Chocolate Bites,2022-08-26,210,343
+Aisha Khan,Canada,Milk Chocolate Bites,2022-08-26,210,371
+Aisha Khan,Australia,Caramel Stuffed Bars,2022-08-26,112,154
+Mira Lawson,India,Mint Chip Choco,2022-08-26,105,425
+Kelci Walkden,USA,Peanut Butter Cubes,2022-08-27,210,429
+Oby Sorrel,Germany,Manuka Honey Choco,2022-08-27,112,393
+Daniel Foster,Canada,Smooth Silky Salty,2022-08-28,63,524
+Kaine Padly,Australia,Berry Fusion,2022-08-28,84,417
+Kelci Walkden,Canada,Caramel Stuffed Bars,2022-08-29,175,102
+Jan Morforth,New Zealand,Peanut Butter Cubes,2022-08-29,70,137
+Aisha Khan,USA,Smooth Silky Salty,2022-08-30,63,416
+Liam Carter,France,After Nines,2022-08-30,84,489
+Arlen Dacey,Canada,Almond Choco,2022-08-30,210,53
+Arlen Dacey,New Zealand,Drinking Coco,2022-08-30,175,387
+Kelci Walkden,France,Caramel Stuffed Bars,2022-08-31,84,208
+Daniel Foster,Canada,Almond Choco,2022-09-02,49,429
+Brien Boise,UK,Mint Chip Choco,2022-09-02,126,110
+Gunar Cockshoot,India,Peanut Butter Cubes,2022-09-02,63,429
+Liam Carter,Australia,Classic Cocoa,2022-09-02,42,513
+Arlen Dacey,Canada,Mint Chip Choco,2022-09-03,140,464
+Oliver Grant,Canada,50% Dark Bites,2022-09-03,91,497
+Brien Boise,USA,Classic Cocoa,2022-09-03,70,88
+Roddy Speechley,USA,Milk Chocolate Bites,2022-09-04,105,346
+Curtice Advani,USA,Orange Choco,2022-09-04,112,79
+Dotty Strutley,USA,Smooth Silky Salty,2022-09-04,140,248
+Kelci Walkden,India,Milk Chocolate Bites,2022-09-05,91,95
+Jehu Rudeforth,USA,Milk Chocolate Bites,2022-09-06,77,111
+Liam Carter,India,50% Dark Bites,2022-09-06,7,371
+Oliver Grant,Germany,Classic Cocoa,2022-09-09,112,62
+Daniel Foster,New Zealand,Classic Cocoa,2022-09-09,210,339
+Oliver Grant,India,50% Dark Bites,2022-09-10,210,436
+Priya Nair,Canada,Orange Choco,2022-09-11,63,213
+Curtice Advani,USA,Classic Cocoa,2022-09-11,14,244
+Aisha Khan,USA,Caramel Stuffed Bars,2022-09-11,126,422
+Roddy Speechley,New Zealand,Smooth Silky Salty,2022-09-11,70,413
+Brien Boise,France,Peanut Butter Cubes,2022-09-12,77,81
+Aisha Khan,Germany,50% Dark Bites,2022-09-12,210,68
+Jehu Rudeforth,Canada,Manuka Honey Choco,2022-09-13,28,21
+Roddy Speechley,Canada,After Nines,2022-09-13,91,521
+Aisha Khan,India,Milk Chocolate Bites,2022-09-13,77,482
+Kaine Padly,France,Drinking Coco,2022-09-14,175,125
+Beverie Moffet,USA,Orange Choco,2022-09-14,70,115
+Jehu Rudeforth,Canada,Mint Chip Choco,2022-09-14,14,425
+Curtice Advani,New Zealand,Coconut Dream,2022-09-14,56,368
+Oby Sorrel,Canada,Almond Choco,2022-09-15,35,360
+Daniel Foster,New Zealand,Peanut Butter Cubes,2022-09-16,91,523
+Jan Morforth,Canada,Almond Choco,2022-09-17,35,141
+Oliver Grant,Germany,50% Dark Bites,2022-09-17,84,144
+Kaine Padly,Australia,50% Dark Bites,2022-09-17,84,68
+Daniel Foster,USA,Spicy Special Slims,2022-09-17,84,73
+Jan Morforth,France,Peanut Butter Cubes,2022-09-17,112,303
+Jehu Rudeforth,USA,50% Dark Bites,2022-09-18,140,351
+Neha Sharma,UK,Coconut Dream,2022-09-18,175,403
+Gunar Cockshoot,Australia,Peanut Butter Cubes,2022-09-18,14,453
+Jan Morforth,New Zealand,After Nines,2022-09-19,70,235
+Brien Boise,UK,50% Dark Bites,2022-09-19,49,297
+Liam Carter,Australia,Almond Choco,2022-09-20,56,136
+Dotty Strutley,Canada,Smooth Silky Salty,2022-09-22,175,293
+Priya Nair,Australia,50% Dark Bites,2022-09-24,126,224
+Oliver Grant,Canada,Classic Cocoa,2022-09-25,175,38
+Beverie Moffet,Canada,After Nines,2022-09-25,63,425
+Priya Nair,France,Manuka Honey Choco,2022-09-27,56,295
+Curtice Advani,Canada,Peanut Butter Cubes,2022-09-27,14,413
+Jehu Rudeforth,India,After Nines,2022-09-28,42,96
+Neha Sharma,France,Milk Chocolate Bites,2022-09-28,112,521
+Oliver Grant,New Zealand,Hazelnut Crunch,2022-09-28,84,288
+Beverie Moffet,Australia,Spicy Special Slims,2022-09-29,56,384
+Oby Sorrel,New Zealand,Mint Chip Choco,2022-09-29,70,61
+Brien Boise,France,Peanut Butter Cubes,2022-09-29,126,225
+Neha Sharma,Australia,Smooth Silky Salty,2022-09-29,210,511
+Jan Morforth,France,Almond Choco,2022-09-30,35,461
+Mira Lawson,New Zealand,Classic Cocoa,2022-09-30,126,205
+Neha Sharma,Germany,Peanut Butter Cubes,2022-10-02,105,397
+Mira Lawson,UK,Peanut Butter Cubes,2022-10-02,49,242
+Roddy Speechley,Germany,Orange Choco,2022-10-02,91,344
+Oby Sorrel,UK,Caramel Stuffed Bars,2022-10-03,105,298
+Arlen Dacey,UK,Caramel Stuffed Bars,2022-10-03,70,338
+Rohan Mehta,Canada,Smooth Silky Salty,2022-10-03,14,514
+Jan Morforth,USA,Coconut Dream,2022-10-03,35,84
+Kelci Walkden,New Zealand,Manuka Honey Choco,2022-10-04,210,420
+Oliver Grant,Australia,Caramel Stuffed Bars,2022-10-04,14,254
+Jan Morforth,Australia,Caramel Stuffed Bars,2022-10-06,49,290
+Jan Morforth,Canada,Drinking Coco,2022-10-07,7,205
+Jehu Rudeforth,France,Milk Chocolate Bites,2022-10-07,49,375
+Priya Nair,India,Milk Chocolate Bites,2022-10-07,21,247
+Curtice Advani,Canada,Caramel Stuffed Bars,2022-10-07,49,490
+Neha Sharma,Australia,99% Dark & Pure,2022-10-07,140,204
+Kaine Padly,UK,Classic Cocoa,2022-10-08,70,149
+Liam Carter,Canada,Almond Choco,2022-10-09,140,321
+Gunar Cockshoot,UK,Coconut Dream,2022-10-09,70,255
+Beverie Moffet,Australia,Hazelnut Crunch,2022-10-09,21,348
+Aisha Khan,France,99% Dark & Pure,2022-10-10,210,449
+Daniel Foster,New Zealand,Drinking Coco,2022-10-11,210,512
+Neha Sharma,USA,Choco Coated Almonds,2022-10-11,49,323
+Oliver Grant,Canada,Hazelnut Crunch,2022-10-11,28,299
+Roddy Speechley,India,Classic Cocoa,2022-10-11,63,198
+Kaine Padly,UK,Caramel Stuffed Bars,2022-10-11,35,288
+Jehu Rudeforth,USA,Peanut Butter Cubes,2022-10-12,140,228
+Kelci Walkden,India,Manuka Honey Choco,2022-10-12,63,283
+Arlen Dacey,Germany,Classic Cocoa,2022-10-13,77,48
+Priya Nair,Australia,Hazelnut Crunch,2022-10-13,210,408
+Brien Boise,India,99% Dark & Pure,2022-10-13,28,201
+Kaine Padly,Canada,Spicy Special Slims,2022-10-14,112,475
+Daniel Foster,New Zealand,After Nines,2022-10-15,35,327
+Beverie Moffet,New Zealand,Milk Chocolate Bites,2022-10-16,84,206
+Daniel Foster,France,50% Dark Bites,2022-10-16,175,28
+Brien Boise,UK,Choco Coated Almonds,2022-10-16,49,536
+Kelci Walkden,Australia,Smooth Silky Salty,2022-10-18,7,114
+Neha Sharma,France,Berry Fusion,2022-10-18,70,66
+Liam Carter,Germany,Manuka Honey Choco,2022-10-18,49,25
+Kaine Padly,New Zealand,After Nines,2022-10-20,175,58
+Roddy Speechley,India,Manuka Honey Choco,2022-10-20,21,177
+Rohan Mehta,India,Orange Choco,2022-10-21,105,403
+Daniel Foster,New Zealand,Orange Choco,2022-10-21,140,98
+Oliver Grant,India,Peanut Butter Cubes,2022-10-22,112,373
+Liam Carter,USA,Drinking Coco,2022-10-22,28,539
+Kelci Walkden,UK,50% Dark Bites,2022-10-22,210,431
+Brien Boise,New Zealand,Orange Choco,2022-10-23,49,23
+Jehu Rudeforth,New Zealand,Mint Chip Choco,2022-10-23,63,134
+Roddy Speechley,India,Caramel Stuffed Bars,2022-10-23,112,74
+Oliver Grant,France,Smooth Silky Salty,2022-10-24,70,331
+Jan Morforth,New Zealand,Berry Fusion,2022-10-24,49,207
+Jehu Rudeforth,USA,Choco Coated Almonds,2022-10-25,49,518
+Jehu Rudeforth,Germany,Coconut Dream,2022-10-26,35,330
+Neha Sharma,USA,After Nines,2022-10-26,112,397
+Rohan Mehta,Germany,Peanut Butter Cubes,2022-10-26,175,268
+Priya Nair,France,Choco Coated Almonds,2022-10-27,35,392
+Mira Lawson,Germany,Drinking Coco,2022-10-28,126,185
+Rohan Mehta,India,Coconut Dream,2022-10-28,84,450
+Oby Sorrel,France,Orange Choco,2022-10-28,63,207
+Priya Nair,India,Orange Choco,2022-10-29,105,544
+Oby Sorrel,Germany,Mint Chip Choco,2022-10-29,21,31
+Aisha Khan,New Zealand,Manuka Honey Choco,2022-10-29,56,120
+Jan Morforth,India,Smooth Silky Salty,2022-10-29,70,286
+Dotty Strutley,New Zealand,Hazelnut Crunch,2022-10-30,21,164
+Roddy Speechley,Australia,Caramel Stuffed Bars,2022-10-30,56,408
+Kelci Walkden,France,Smooth Silky Salty,2022-10-31,28,198
+Kaine Padly,France,Manuka Honey Choco,2022-11-01,84,109
+Jan Morforth,Canada,Almond Choco,2022-11-03,91,32
+Neha Sharma,USA,Milk Chocolate Bites,2022-11-03,84,111
+Oliver Grant,Canada,Classic Cocoa,2022-11-03,49,225
+Brien Boise,India,Drinking Coco,2022-11-04,140,249
+Jehu Rudeforth,Germany,Choco Coated Almonds,2022-11-04,35,306
+Rohan Mehta,New Zealand,Berry Fusion,2022-11-05,63,160
+Oby Sorrel,UK,After Nines,2022-11-05,105,488
+Oliver Grant,France,Almond Choco,2022-11-06,210,443
+Jehu Rudeforth,India,Orange Choco,2022-11-06,7,215
+Gunar Cockshoot,USA,After Nines,2022-11-06,49,342
+Jan Morforth,France,Mint Chip Choco,2022-11-08,105,321
+Jehu Rudeforth,Australia,Berry Fusion,2022-11-08,28,123
+Neha Sharma,UK,Choco Coated Almonds,2022-11-09,49,236
+Beverie Moffet,Canada,Spicy Special Slims,2022-11-09,105,544
+Kelci Walkden,Australia,Choco Coated Almonds,2022-11-10,49,343
+Neha Sharma,Canada,Coconut Dream,2022-11-10,175,372
+Rohan Mehta,India,Smooth Silky Salty,2022-11-11,77,205
+Curtice Advani,UK,After Nines,2022-11-11,210,100
+Rohan Mehta,Canada,Drinking Coco,2022-11-11,63,321
+Dotty Strutley,UK,Manuka Honey Choco,2022-11-12,105,108
+Priya Nair,New Zealand,Spicy Special Slims,2022-11-12,112,445
+Daniel Foster,UK,Peanut Butter Cubes,2022-11-12,91,537
+Rohan Mehta,Canada,Almond Choco,2022-11-13,70,150
+Curtice Advani,Germany,After Nines,2022-11-13,21,81
+Liam Carter,India,Drinking Coco,2022-11-14,28,396
+Rohan Mehta,Australia,Smooth Silky Salty,2022-11-14,56,108
+Kaine Padly,New Zealand,Caramel Stuffed Bars,2022-11-15,112,67
+Mira Lawson,France,Choco Coated Almonds,2022-11-16,210,522
+Oliver Grant,UK,99% Dark & Pure,2022-11-17,21,32
+Kaine Padly,India,Coconut Dream,2022-11-17,63,389
+Kelci Walkden,Australia,Choco Coated Almonds,2022-11-18,7,210
+Arlen Dacey,UK,Manuka Honey Choco,2022-11-18,140,170
+Kaine Padly,UK,Coconut Dream,2022-11-18,140,181
+Gunar Cockshoot,UK,Spicy Special Slims,2022-11-20,91,123
+Gunar Cockshoot,Germany,Spicy Special Slims,2022-11-20,77,103
+Oby Sorrel,France,99% Dark & Pure,2022-11-20,28,433
+Rohan Mehta,India,99% Dark & Pure,2022-11-20,77,272
+Jehu Rudeforth,New Zealand,Mint Chip Choco,2022-11-22,77,169
+Daniel Foster,Germany,Almond Choco,2022-11-22,35,527
+Curtice Advani,France,Choco Coated Almonds,2022-11-23,63,480
+Aisha Khan,New Zealand,Choco Coated Almonds,2022-11-25,42,27
+Oby Sorrel,New Zealand,Caramel Stuffed Bars,2022-11-25,70,333
+Gunar Cockshoot,India,Smooth Silky Salty,2022-11-25,175,42
+Arlen Dacey,UK,50% Dark Bites,2022-11-25,42,378
+Liam Carter,France,Berry Fusion,2022-11-26,35,83
+Neha Sharma,New Zealand,Coconut Dream,2022-11-27,28,230
+Rohan Mehta,Canada,Choco Coated Almonds,2022-11-27,28,88
+Curtice Advani,Canada,Berry Fusion,2022-11-27,70,100
+Roddy Speechley,India,Milk Chocolate Bites,2022-11-27,126,344
+Kaine Padly,New Zealand,Classic Cocoa,2022-11-27,91,114
+Brien Boise,UK,Classic Cocoa,2022-11-27,140,145
+Liam Carter,Australia,Classic Cocoa,2022-11-28,49,404
+Jan Morforth,USA,Manuka Honey Choco,2022-11-28,140,117
+Roddy Speechley,UK,Peanut Butter Cubes,2022-11-28,112,511
+Neha Sharma,India,Spicy Special Slims,2022-11-29,14,309
+Arlen Dacey,USA,Mint Chip Choco,2022-11-30,175,289
+Oliver Grant,New Zealand,Hazelnut Crunch,2022-11-30,42,335
+Aisha Khan,Australia,Orange Choco,2022-12-01,14,422
+Gunar Cockshoot,USA,Hazelnut Crunch,2022-12-01,126,253
+Rohan Mehta,Australia,Orange Choco,2022-12-02,210,25
+Jehu Rudeforth,France,99% Dark & Pure,2022-12-02,84,225
+Roddy Speechley,New Zealand,Berry Fusion,2022-12-02,35,230
+Brien Boise,New Zealand,Hazelnut Crunch,2022-12-03,14,527
+Liam Carter,USA,Orange Choco,2022-12-03,210,393
+Oliver Grant,Germany,Caramel Stuffed Bars,2022-12-03,126,56
+Brien Boise,France,Manuka Honey Choco,2022-12-05,42,34
+Jehu Rudeforth,Australia,Manuka Honey Choco,2022-12-05,126,239
+Arlen Dacey,India,After Nines,2022-12-05,28,311
+Rohan Mehta,New Zealand,99% Dark & Pure,2022-12-06,28,284
+Beverie Moffet,Australia,Spicy Special Slims,2022-12-06,175,284
+Jehu Rudeforth,UK,Choco Coated Almonds,2022-12-06,105,202
+Oby Sorrel,Germany,50% Dark Bites,2022-12-06,7,505
+Beverie Moffet,Australia,Milk Chocolate Bites,2022-12-06,175,291
+Beverie Moffet,New Zealand,Hazelnut Crunch,2022-12-07,210,154
+Liam Carter,Germany,Caramel Stuffed Bars,2022-12-07,112,362
+Jehu Rudeforth,India,Drinking Coco,2022-12-08,70,421
+Dotty Strutley,New Zealand,Mint Chip Choco,2022-12-08,77,441
+Brien Boise,New Zealand,Berry Fusion,2022-12-08,28,542
+Beverie Moffet,Canada,Manuka Honey Choco,2022-12-08,70,301
+Roddy Speechley,New Zealand,Spicy Special Slims,2022-12-09,112,445
+Roddy Speechley,UK,Smooth Silky Salty,2022-12-10,63,159
+Jan Morforth,France,Classic Cocoa,2022-12-10,140,525
+Daniel Foster,Canada,Mint Chip Choco,2022-12-11,70,392
+Gunar Cockshoot,France,Caramel Stuffed Bars,2022-12-11,42,519
+Brien Boise,UK,Classic Cocoa,2022-12-12,77,58
+Jan Morforth,Australia,Mint Chip Choco,2022-12-12,91,457
+Oliver Grant,India,Coconut Dream,2022-12-12,77,69
+Oby Sorrel,Germany,Smooth Silky Salty,2022-12-13,210,146
+Oliver Grant,Australia,Mint Chip Choco,2022-12-14,49,42
+Oby Sorrel,Australia,Spicy Special Slims,2022-12-14,49,479
+Aisha Khan,USA,99% Dark & Pure,2022-12-15,70,325
+Brien Boise,Canada,50% Dark Bites,2022-12-16,77,106
+Curtice Advani,Canada,Caramel Stuffed Bars,2022-12-18,70,293
+Jehu Rudeforth,India,Orange Choco,2022-12-18,126,442
+Brien Boise,USA,Peanut Butter Cubes,2022-12-19,70,48
+Jehu Rudeforth,UK,Peanut Butter Cubes,2022-12-19,126,52
+Dotty Strutley,Germany,Hazelnut Crunch,2022-12-20,77,213
+Mira Lawson,India,Drinking Coco,2022-12-20,140,128
+Priya Nair,France,Berry Fusion,2022-12-20,140,145
+Daniel Foster,Australia,Peanut Butter Cubes,2022-12-22,112,335
+Aisha Khan,USA,Mint Chip Choco,2022-12-22,84,149
+Kelci Walkden,Australia,Spicy Special Slims,2022-12-22,112,433
+Jan Morforth,Canada,Hazelnut Crunch,2022-12-23,49,514
+Daniel Foster,New Zealand,Hazelnut Crunch,2022-12-23,112,346
+Priya Nair,USA,Spicy Special Slims,2022-12-24,112,329
+Oliver Grant,Australia,99% Dark & Pure,2022-12-25,49,308
+Curtice Advani,New Zealand,Smooth Silky Salty,2022-12-25,7,273
+Jan Morforth,USA,Orange Choco,2022-12-25,91,273
+Dotty Strutley,Canada,Drinking Coco,2022-12-27,105,460
+Aisha Khan,UK,Manuka Honey Choco,2022-12-28,56,314
+Mira Lawson,Germany,Spicy Special Slims,2022-12-28,140,35
+Jan Morforth,France,Mint Chip Choco,2022-12-28,42,312
+Jehu Rudeforth,India,Manuka Honey Choco,2022-12-29,7,367
+Oliver Grant,New Zealand,Caramel Stuffed Bars,2022-12-29,91,32
+Beverie Moffet,India,Manuka Honey Choco,2022-12-29,63,476
+Kelci Walkden,Germany,Peanut Butter Cubes,2022-12-29,84,435
+Oby Sorrel,UK,Choco Coated Almonds,2022-12-29,112,325
+Rohan Mehta,France,Hazelnut Crunch,2022-12-30,42,268
+Dotty Strutley,France,Hazelnut Crunch,2022-12-30,21,410
+Jan Morforth,Canada,Choco Coated Almonds,2022-12-30,14,188
+Kelci Walkden,New Zealand,Berry Fusion,2022-12-30,7,136
+Oliver Grant,Germany,Milk Chocolate Bites,2022-12-31,42,409
+Roddy Speechley,India,Manuka Honey Choco,2022-12-31,84,275
+Rohan Mehta,Canada,Smooth Silky Salty,2023-01-01,56,273
+Beverie Moffet,Australia,Choco Coated Almonds,2023-01-02,84,436
+Priya Nair,USA,Peanut Butter Cubes,2023-01-02,84,370
+Rohan Mehta,USA,Mint Chip Choco,2023-01-02,14,528
+Arlen Dacey,USA,Smooth Silky Salty,2023-01-03,112,147
+Gunar Cockshoot,France,Orange Choco,2023-01-03,49,413
+Oliver Grant,USA,Drinking Coco,2023-01-04,7,441
+Kelci Walkden,New Zealand,Orange Choco,2023-01-04,21,211
+Oby Sorrel,New Zealand,99% Dark & Pure,2023-01-05,70,475
+Dotty Strutley,India,Almond Choco,2023-01-05,210,450
+Jan Morforth,Australia,Berry Fusion,2023-01-05,126,29
+Oliver Grant,Canada,Hazelnut Crunch,2023-01-05,175,152
+Aisha Khan,New Zealand,Hazelnut Crunch,2023-01-06,140,246
+Oliver Grant,USA,Peanut Butter Cubes,2023-01-07,91,536
+Jehu Rudeforth,Germany,Orange Choco,2023-01-08,56,134
+Arlen Dacey,USA,Almond Choco,2023-01-08,105,366
+Curtice Advani,France,50% Dark Bites,2023-01-09,112,259
+Arlen Dacey,India,Classic Cocoa,2023-01-10,21,229
+Kaine Padly,Germany,Smooth Silky Salty,2023-01-10,210,219
+Oliver Grant,India,Coconut Dream,2023-01-10,21,37
+Rohan Mehta,USA,Orange Choco,2023-01-10,70,30
+Jan Morforth,UK,Smooth Silky Salty,2023-01-12,14,265
+Brien Boise,New Zealand,99% Dark & Pure,2023-01-12,140,465
+Brien Boise,USA,Choco Coated Almonds,2023-01-12,210,138
+Jehu Rudeforth,New Zealand,Berry Fusion,2023-01-13,77,439
+Jan Morforth,New Zealand,Peanut Butter Cubes,2023-01-13,140,413
+Oliver Grant,UK,99% Dark & Pure,2023-01-14,175,387
+Jan Morforth,India,Hazelnut Crunch,2023-01-14,175,329
+Aisha Khan,Germany,Classic Cocoa,2023-01-14,140,424
+Neha Sharma,USA,Smooth Silky Salty,2023-01-14,140,176
+Dotty Strutley,Germany,Smooth Silky Salty,2023-01-15,210,246
+Mira Lawson,Canada,Mint Chip Choco,2023-01-15,112,65
+Priya Nair,India,Classic Cocoa,2023-01-17,70,144
+Gunar Cockshoot,Canada,Berry Fusion,2023-01-18,49,38
+Roddy Speechley,India,50% Dark Bites,2023-01-19,7,531
+Rohan Mehta,India,After Nines,2023-01-19,140,441
+Oliver Grant,India,Almond Choco,2023-01-20,42,139
+Beverie Moffet,UK,After Nines,2023-01-20,112,356
+Curtice Advani,Germany,Drinking Coco,2023-01-21,84,518
+Mira Lawson,Canada,Peanut Butter Cubes,2023-01-21,140,277
+Priya Nair,France,Smooth Silky Salty,2023-01-21,14,201
+Kaine Padly,Germany,Manuka Honey Choco,2023-01-22,175,290
+Beverie Moffet,Australia,Drinking Coco,2023-01-22,56,224
+Dotty Strutley,New Zealand,Orange Choco,2023-01-22,14,472
+Jehu Rudeforth,USA,Drinking Coco,2023-01-23,210,216
+Jan Morforth,USA,Orange Choco,2023-01-23,42,21
+Mira Lawson,France,Manuka Honey Choco,2023-01-24,35,465
+Beverie Moffet,India,Orange Choco,2023-01-26,126,29
+Beverie Moffet,Germany,Peanut Butter Cubes,2023-01-26,175,415
+Priya Nair,Germany,Almond Choco,2023-01-27,21,156
+Arlen Dacey,France,Classic Cocoa,2023-01-27,126,372
+Kelci Walkden,New Zealand,Choco Coated Almonds,2023-01-27,28,192
+Beverie Moffet,India,Peanut Butter Cubes,2023-01-28,63,444
+Curtice Advani,France,Manuka Honey Choco,2023-01-28,77,329
+Curtice Advani,France,Mint Chip Choco,2023-01-28,49,373
+Beverie Moffet,USA,Almond Choco,2023-01-29,28,387
+Jehu Rudeforth,Canada,Spicy Special Slims,2023-01-29,210,461
+Roddy Speechley,New Zealand,Berry Fusion,2023-01-29,84,74
+Daniel Foster,Germany,Mint Chip Choco,2023-01-30,28,155
+Priya Nair,Australia,Smooth Silky Salty,2023-01-30,49,491
+Jan Morforth,France,50% Dark Bites,2023-01-30,112,251
+Roddy Speechley,New Zealand,99% Dark & Pure,2023-01-30,49,536
+Arlen Dacey,UK,50% Dark Bites,2023-01-31,84,379
+Kaine Padly,India,Spicy Special Slims,2023-01-31,56,250
+Oby Sorrel,Australia,Coconut Dream,2023-01-31,21,32
+Brien Boise,UK,Choco Coated Almonds,2023-02-01,112,399
+Curtice Advani,Germany,Caramel Stuffed Bars,2023-02-01,175,66
+Kaine Padly,Australia,Caramel Stuffed Bars,2023-02-02,56,507
+Priya Nair,Germany,Milk Chocolate Bites,2023-02-02,77,37
+Curtice Advani,USA,Spicy Special Slims,2023-02-02,77,100
+Oby Sorrel,UK,Peanut Butter Cubes,2023-02-03,210,66
+Gunar Cockshoot,Australia,Spicy Special Slims,2023-02-03,63,84
+Kelci Walkden,France,50% Dark Bites,2023-02-04,105,518
+Jan Morforth,France,Smooth Silky Salty,2023-02-04,7,69
+Rohan Mehta,Australia,Coconut Dream,2023-02-04,56,299
+Brien Boise,Canada,Caramel Stuffed Bars,2023-02-06,112,519
+Roddy Speechley,New Zealand,Almond Choco,2023-02-07,140,252
+Mira Lawson,Australia,99% Dark & Pure,2023-02-07,7,254
+Arlen Dacey,New Zealand,Spicy Special Slims,2023-02-07,210,204
+Liam Carter,USA,Caramel Stuffed Bars,2023-02-07,140,541
+Oliver Grant,New Zealand,Peanut Butter Cubes,2023-02-07,175,51
+Neha Sharma,France,Orange Choco,2023-02-07,14,389
+Dotty Strutley,Canada,Hazelnut Crunch,2023-02-07,63,259
+Arlen Dacey,Canada,Classic Cocoa,2023-02-08,84,167
+Roddy Speechley,India,Caramel Stuffed Bars,2023-02-08,21,507
+Arlen Dacey,India,50% Dark Bites,2023-02-09,14,314
+Gunar Cockshoot,France,Mint Chip Choco,2023-02-09,175,245
+Daniel Foster,UK,Almond Choco,2023-02-09,105,196
+Priya Nair,New Zealand,Choco Coated Almonds,2023-02-10,35,424
+Aisha Khan,UK,50% Dark Bites,2023-02-10,63,198
+Oby Sorrel,UK,After Nines,2023-02-11,84,520
+Curtice Advani,India,Smooth Silky Salty,2023-02-12,140,453
+Oby Sorrel,India,Smooth Silky Salty,2023-02-12,49,280
+Daniel Foster,USA,Coconut Dream,2023-02-13,175,259
+Rohan Mehta,New Zealand,Caramel Stuffed Bars,2023-02-13,105,340
+Kelci Walkden,India,After Nines,2023-02-13,91,111
+Beverie Moffet,Germany,Smooth Silky Salty,2023-02-13,7,276
+Priya Nair,Germany,Caramel Stuffed Bars,2023-02-14,42,528
+Liam Carter,Germany,Manuka Honey Choco,2023-02-15,35,111
+Liam Carter,USA,Smooth Silky Salty,2023-02-15,42,526
+Kelci Walkden,France,Mint Chip Choco,2023-02-15,210,154
+Neha Sharma,New Zealand,Mint Chip Choco,2023-02-15,21,392
+Dotty Strutley,UK,Mint Chip Choco,2023-02-15,91,25
+Neha Sharma,UK,Coconut Dream,2023-02-16,7,368
+Dotty Strutley,UK,Almond Choco,2023-02-16,49,489
+Roddy Speechley,UK,Mint Chip Choco,2023-02-18,49,225
+Aisha Khan,UK,Classic Cocoa,2023-02-18,112,443
+Kaine Padly,Germany,Caramel Stuffed Bars,2023-02-19,91,59
+Jehu Rudeforth,New Zealand,Almond Choco,2023-02-20,77,526
+Oliver Grant,UK,50% Dark Bites,2023-02-20,70,235
+Daniel Foster,France,Spicy Special Slims,2023-02-21,70,348
+Curtice Advani,UK,Manuka Honey Choco,2023-02-22,175,123
+Roddy Speechley,USA,Almond Choco,2023-02-23,42,504
+Neha Sharma,France,Orange Choco,2023-02-24,77,204
+Liam Carter,India,Mint Chip Choco,2023-02-25,140,290
+Kelci Walkden,Germany,Coconut Dream,2023-02-25,210,504
+Priya Nair,UK,Choco Coated Almonds,2023-02-25,14,432
+Liam Carter,France,Spicy Special Slims,2023-02-26,21,122
+Oby Sorrel,New Zealand,Hazelnut Crunch,2023-02-26,84,244
+Kaine Padly,UK,Peanut Butter Cubes,2023-02-27,70,540
+Beverie Moffet,New Zealand,Mint Chip Choco,2023-02-27,35,316
+Kaine Padly,India,Orange Choco,2023-02-28,49,370
+Dotty Strutley,France,99% Dark & Pure,2023-02-28,42,484
+Brien Boise,India,99% Dark & Pure,2023-02-28,35,260
+Dotty Strutley,New Zealand,Coconut Dream,2023-03-01,126,510
+Daniel Foster,France,After Nines,2023-03-02,112,168
+Kaine Padly,Australia,Milk Chocolate Bites,2023-03-02,91,40
+Brien Boise,Australia,Orange Choco,2023-03-02,175,394
+Brien Boise,India,Berry Fusion,2023-03-03,35,516
+Jehu Rudeforth,Australia,Coconut Dream,2023-03-03,28,356
+Dotty Strutley,USA,Peanut Butter Cubes,2023-03-03,210,401
+Brien Boise,France,After Nines,2023-03-04,7,142
+Kaine Padly,UK,Coconut Dream,2023-03-04,140,54
+Curtice Advani,India,Milk Chocolate Bites,2023-03-04,70,357
+Priya Nair,New Zealand,Choco Coated Almonds,2023-03-04,35,37
+Oby Sorrel,New Zealand,50% Dark Bites,2023-03-05,28,128
+Roddy Speechley,Germany,Spicy Special Slims,2023-03-05,105,533
+Liam Carter,Australia,Manuka Honey Choco,2023-03-05,91,371
+Liam Carter,India,Almond Choco,2023-03-05,105,210
+Beverie Moffet,Canada,After Nines,2023-03-06,28,353
+Liam Carter,Canada,Hazelnut Crunch,2023-03-07,7,73
+Liam Carter,Germany,Peanut Butter Cubes,2023-03-08,21,185
+Kelci Walkden,New Zealand,Coconut Dream,2023-03-08,7,73
+Curtice Advani,USA,50% Dark Bites,2023-03-09,175,295
+Roddy Speechley,France,Peanut Butter Cubes,2023-03-09,56,412
+Daniel Foster,USA,Manuka Honey Choco,2023-03-11,91,384
+Jehu Rudeforth,Germany,Mint Chip Choco,2023-03-11,175,320
+Roddy Speechley,France,Spicy Special Slims,2023-03-12,112,99
+Aisha Khan,Germany,Coconut Dream,2023-03-12,28,483
+Roddy Speechley,USA,Coconut Dream,2023-03-12,56,105
+Oliver Grant,Canada,Drinking Coco,2023-03-12,112,297
+Rohan Mehta,New Zealand,Hazelnut Crunch,2023-03-12,210,279
+Mira Lawson,India,Drinking Coco,2023-03-12,63,106
+Priya Nair,France,Milk Chocolate Bites,2023-03-13,105,396
+Mira Lawson,India,Hazelnut Crunch,2023-03-13,84,339
+Dotty Strutley,USA,Mint Chip Choco,2023-03-14,21,303
+Kaine Padly,Canada,Milk Chocolate Bites,2023-03-14,105,300
+Beverie Moffet,France,Manuka Honey Choco,2023-03-16,77,310
+Daniel Foster,Germany,99% Dark & Pure,2023-03-16,14,224
+Oliver Grant,UK,Manuka Honey Choco,2023-03-16,7,204
+Priya Nair,Australia,Milk Chocolate Bites,2023-03-17,77,484
+Jan Morforth,Australia,99% Dark & Pure,2023-03-17,175,402
+Neha Sharma,Canada,Hazelnut Crunch,2023-03-17,112,472
+Jan Morforth,USA,Manuka Honey Choco,2023-03-17,140,340
+Roddy Speechley,UK,50% Dark Bites,2023-03-17,84,60
+Liam Carter,India,50% Dark Bites,2023-03-17,77,225
+Priya Nair,Germany,Choco Coated Almonds,2023-03-18,7,111
+Daniel Foster,India,50% Dark Bites,2023-03-19,210,227
+Beverie Moffet,Canada,Caramel Stuffed Bars,2023-03-19,63,483
+Curtice Advani,France,Drinking Coco,2023-03-20,91,172
+Oby Sorrel,New Zealand,Hazelnut Crunch,2023-03-21,42,326
+Oby Sorrel,France,Smooth Silky Salty,2023-03-21,70,199
+Kelci Walkden,Canada,Hazelnut Crunch,2023-03-22,14,126
+Roddy Speechley,Australia,50% Dark Bites,2023-03-22,63,342
+Neha Sharma,Canada,Classic Cocoa,2023-03-22,56,197
+Brien Boise,France,99% Dark & Pure,2023-03-22,63,532
+Neha Sharma,USA,Caramel Stuffed Bars,2023-03-23,56,108
+Beverie Moffet,France,Peanut Butter Cubes,2023-03-23,175,239
+Brien Boise,Canada,Coconut Dream,2023-03-23,35,470
+Daniel Foster,UK,Almond Choco,2023-03-23,77,434
+Gunar Cockshoot,France,Peanut Butter Cubes,2023-03-23,77,459
+Brien Boise,Germany,99% Dark & Pure,2023-03-24,140,344
+Oby Sorrel,Australia,Milk Chocolate Bites,2023-03-24,210,430
+Jehu Rudeforth,UK,Milk Chocolate Bites,2023-03-25,77,276
+Aisha Khan,France,Choco Coated Almonds,2023-03-25,56,250
+Oby Sorrel,Australia,Spicy Special Slims,2023-03-26,210,379
+Curtice Advani,UK,Orange Choco,2023-03-26,28,405
+Gunar Cockshoot,Australia,Berry Fusion,2023-03-26,70,219
+Oliver Grant,Australia,Milk Chocolate Bites,2023-03-28,28,273
+Kaine Padly,New Zealand,Manuka Honey Choco,2023-03-28,77,32
+Priya Nair,UK,Milk Chocolate Bites,2023-03-28,49,155
+Jan Morforth,USA,Smooth Silky Salty,2023-03-29,84,539
+Curtice Advani,USA,Peanut Butter Cubes,2023-03-29,84,104
+Beverie Moffet,Germany,Coconut Dream,2023-03-29,140,402
+Jan Morforth,India,Milk Chocolate Bites,2023-03-30,105,162
+Roddy Speechley,India,Berry Fusion,2023-03-30,42,49
+Rohan Mehta,France,Hazelnut Crunch,2023-03-30,105,299
+Dotty Strutley,USA,Milk Chocolate Bites,2023-03-30,21,212
+Liam Carter,Germany,Classic Cocoa,2023-03-30,112,182
+Neha Sharma,France,Peanut Butter Cubes,2023-03-31,126,477
+Gunar Cockshoot,USA,Spicy Special Slims,2023-03-31,21,42
+Liam Carter,Germany,Mint Chip Choco,2023-04-02,112,379
+Liam Carter,New Zealand,After Nines,2023-04-02,105,316
+Jehu Rudeforth,Australia,Orange Choco,2023-04-02,84,192
+Gunar Cockshoot,France,Orange Choco,2023-04-02,7,58
+Jehu Rudeforth,Germany,After Nines,2023-04-02,140,356
+Kaine Padly,Canada,Milk Chocolate Bites,2023-04-03,63,78
+Liam Carter,France,Coconut Dream,2023-04-05,42,244
+Liam Carter,France,Almond Choco,2023-04-05,175,538
+Liam Carter,UK,Peanut Butter Cubes,2023-04-05,7,282
+Oliver Grant,India,Spicy Special Slims,2023-04-05,35,227
+Jan Morforth,USA,Classic Cocoa,2023-04-06,84,484
+Arlen Dacey,New Zealand,Classic Cocoa,2023-04-06,49,72
+Priya Nair,India,Caramel Stuffed Bars,2023-04-06,21,439
+Arlen Dacey,UK,Milk Chocolate Bites,2023-04-07,14,425
+Brien Boise,USA,Spicy Special Slims,2023-04-07,140,65
+Priya Nair,India,Coconut Dream,2023-04-07,7,69
+Oliver Grant,USA,Choco Coated Almonds,2023-04-07,35,119
+Oby Sorrel,Canada,Peanut Butter Cubes,2023-04-07,140,196
+Oby Sorrel,New Zealand,After Nines,2023-04-09,7,369
+Rohan Mehta,France,Peanut Butter Cubes,2023-04-10,7,270
+Aisha Khan,Germany,Choco Coated Almonds,2023-04-10,28,240
+Daniel Foster,New Zealand,After Nines,2023-04-10,49,215
+Kelci Walkden,UK,Caramel Stuffed Bars,2023-04-10,14,483
+Aisha Khan,France,Caramel Stuffed Bars,2023-04-10,105,381
+Priya Nair,India,Almond Choco,2023-04-11,42,399
+Daniel Foster,Canada,99% Dark & Pure,2023-04-11,21,489
+Liam Carter,Canada,Milk Chocolate Bites,2023-04-11,175,502
+Jehu Rudeforth,Canada,Manuka Honey Choco,2023-04-11,77,138
+Curtice Advani,Australia,Drinking Coco,2023-04-14,14,71
+Daniel Foster,New Zealand,Orange Choco,2023-04-14,28,377
+Mira Lawson,India,Choco Coated Almonds,2023-04-14,91,64
+Liam Carter,India,50% Dark Bites,2023-04-14,210,106
+Oby Sorrel,USA,Coconut Dream,2023-04-14,140,340
+Jan Morforth,India,50% Dark Bites,2023-04-14,42,286
+Kaine Padly,USA,Spicy Special Slims,2023-04-14,14,224
+Oby Sorrel,India,50% Dark Bites,2023-04-14,7,425
+Liam Carter,New Zealand,Peanut Butter Cubes,2023-04-15,175,238
+Priya Nair,UK,Coconut Dream,2023-04-15,28,284
+Dotty Strutley,UK,Peanut Butter Cubes,2023-04-16,21,75
+Jan Morforth,Australia,Mint Chip Choco,2023-04-16,175,60
+Neha Sharma,Australia,After Nines,2023-04-16,70,102
+Rohan Mehta,Germany,Manuka Honey Choco,2023-04-17,7,500
+Mira Lawson,France,50% Dark Bites,2023-04-17,84,424
+Curtice Advani,Australia,Berry Fusion,2023-04-18,77,204
+Brien Boise,USA,Drinking Coco,2023-04-18,210,150
+Dotty Strutley,New Zealand,Caramel Stuffed Bars,2023-04-18,49,459
+Brien Boise,UK,Manuka Honey Choco,2023-04-18,91,355
+Rohan Mehta,UK,Berry Fusion,2023-04-19,70,343
+Gunar Cockshoot,New Zealand,Hazelnut Crunch,2023-04-19,91,371
+Neha Sharma,UK,Hazelnut Crunch,2023-04-19,210,212
+Kelci Walkden,UK,Milk Chocolate Bites,2023-04-19,56,273
+Neha Sharma,India,Drinking Coco,2023-04-20,7,514
+Oliver Grant,Germany,Classic Cocoa,2023-04-20,91,255
+Kaine Padly,Canada,Peanut Butter Cubes,2023-04-20,35,77
+Oby Sorrel,France,Smooth Silky Salty,2023-04-20,210,92
+Beverie Moffet,Canada,Orange Choco,2023-04-21,77,346
+Oliver Grant,Germany,Peanut Butter Cubes,2023-04-21,126,49
+Rohan Mehta,New Zealand,Caramel Stuffed Bars,2023-04-21,7,484
+Beverie Moffet,USA,Coconut Dream,2023-04-23,126,536
+Jan Morforth,Germany,Manuka Honey Choco,2023-04-25,140,525
+Kelci Walkden,India,Peanut Butter Cubes,2023-04-25,140,178
+Kaine Padly,Canada,Classic Cocoa,2023-04-25,105,397
+Daniel Foster,India,Peanut Butter Cubes,2023-04-26,126,348
+Priya Nair,UK,Smooth Silky Salty,2023-04-26,77,125
+Daniel Foster,France,Caramel Stuffed Bars,2023-04-26,42,72
+Jan Morforth,Canada,50% Dark Bites,2023-04-26,84,28
+Oliver Grant,USA,Hazelnut Crunch,2023-04-27,84,87
+Curtice Advani,Australia,Orange Choco,2023-04-27,63,392
+Kaine Padly,New Zealand,Almond Choco,2023-04-28,14,108
+Gunar Cockshoot,France,After Nines,2023-04-28,49,321
+Arlen Dacey,UK,99% Dark & Pure,2023-04-28,63,536
+Aisha Khan,Canada,After Nines,2023-04-29,42,122
+Oby Sorrel,India,99% Dark & Pure,2023-04-29,175,181
+Aisha Khan,India,Almond Choco,2023-04-29,56,252
+Beverie Moffet,New Zealand,Almond Choco,2023-04-29,140,325
+Oby Sorrel,USA,Almond Choco,2023-04-30,126,520
+Kelci Walkden,Germany,Smooth Silky Salty,2023-05-01,49,244
+Liam Carter,India,Orange Choco,2023-05-02,140,491
+Aisha Khan,Canada,Peanut Butter Cubes,2023-05-02,210,404
+Liam Carter,New Zealand,Hazelnut Crunch,2023-05-02,105,219
+Priya Nair,USA,After Nines,2023-05-02,63,516
+Arlen Dacey,India,99% Dark & Pure,2023-05-03,126,127
+Oby Sorrel,France,Caramel Stuffed Bars,2023-05-03,63,389
+Dotty Strutley,Canada,Spicy Special Slims,2023-05-03,210,295
+Liam Carter,Germany,Coconut Dream,2023-05-03,140,305
+Oliver Grant,UK,Berry Fusion,2023-05-05,84,423
+Roddy Speechley,USA,Mint Chip Choco,2023-05-05,210,355
+Beverie Moffet,Canada,50% Dark Bites,2023-05-06,7,236
+Dotty Strutley,India,Almond Choco,2023-05-06,77,318
+Mira Lawson,Germany,Choco Coated Almonds,2023-05-06,126,474
+Neha Sharma,Australia,Mint Chip Choco,2023-05-06,112,95
+Priya Nair,France,Drinking Coco,2023-05-07,70,518
+Arlen Dacey,USA,50% Dark Bites,2023-05-07,28,408
+Arlen Dacey,USA,Drinking Coco,2023-05-07,35,472
+Neha Sharma,USA,Hazelnut Crunch,2023-05-08,77,406
+Kelci Walkden,USA,Almond Choco,2023-05-09,84,237
+Liam Carter,UK,Berry Fusion,2023-05-09,35,470
+Curtice Advani,Germany,50% Dark Bites,2023-05-10,112,94
+Liam Carter,USA,Milk Chocolate Bites,2023-05-11,77,285
+Rohan Mehta,Canada,Mint Chip Choco,2023-05-12,28,243
+Gunar Cockshoot,India,Orange Choco,2023-05-13,210,451
+Beverie Moffet,New Zealand,Smooth Silky Salty,2023-05-13,210,417
+Oliver Grant,Germany,Milk Chocolate Bites,2023-05-13,14,226
+Jan Morforth,USA,Classic Cocoa,2023-05-14,210,68
+Oliver Grant,India,Classic Cocoa,2023-05-14,42,521
+Jehu Rudeforth,France,Spicy Special Slims,2023-05-14,35,56
+Curtice Advani,Canada,Classic Cocoa,2023-05-15,84,469
+Mira Lawson,Australia,Classic Cocoa,2023-05-15,140,272
+Neha Sharma,New Zealand,50% Dark Bites,2023-05-15,14,410
+Oliver Grant,Australia,Coconut Dream,2023-05-16,126,478
+Daniel Foster,France,Mint Chip Choco,2023-05-16,84,193
+Jehu Rudeforth,India,Milk Chocolate Bites,2023-05-17,105,433
+Arlen Dacey,Australia,Mint Chip Choco,2023-05-17,91,39
+Kaine Padly,New Zealand,Smooth Silky Salty,2023-05-18,56,244
+Daniel Foster,India,Mint Chip Choco,2023-05-19,49,251
+Roddy Speechley,Germany,Choco Coated Almonds,2023-05-20,63,220
+Dotty Strutley,France,Orange Choco,2023-05-20,21,344
+Mira Lawson,Canada,Classic Cocoa,2023-05-20,91,123
+Oliver Grant,France,After Nines,2023-05-21,7,22
+Jan Morforth,Australia,Spicy Special Slims,2023-05-21,175,68
+Liam Carter,Canada,Hazelnut Crunch,2023-05-22,105,41
+Curtice Advani,New Zealand,Classic Cocoa,2023-05-23,7,436
+Curtice Advani,Canada,Hazelnut Crunch,2023-05-24,70,241
+Jehu Rudeforth,Australia,Choco Coated Almonds,2023-05-24,77,357
+Priya Nair,New Zealand,Coconut Dream,2023-05-25,77,228
+Curtice Advani,India,99% Dark & Pure,2023-05-25,28,74
+Beverie Moffet,Australia,Manuka Honey Choco,2023-05-25,140,226
+Dotty Strutley,USA,Almond Choco,2023-05-25,7,203
+Rohan Mehta,Australia,Milk Chocolate Bites,2023-05-26,84,393
+Rohan Mehta,Canada,Choco Coated Almonds,2023-05-27,140,63
+Aisha Khan,Germany,Classic Cocoa,2023-05-27,28,288
+Oby Sorrel,India,Classic Cocoa,2023-05-28,35,422
+Roddy Speechley,Australia,Caramel Stuffed Bars,2023-05-28,126,337
+Liam Carter,Australia,Berry Fusion,2023-05-28,210,89
+Rohan Mehta,India,Orange Choco,2023-05-29,126,222
+Aisha Khan,Germany,Mint Chip Choco,2023-05-30,49,161
+Liam Carter,France,Drinking Coco,2023-05-30,42,416
+Priya Nair,USA,Spicy Special Slims,2023-05-30,7,166
+Brien Boise,India,Mint Chip Choco,2023-05-30,77,62
+Gunar Cockshoot,New Zealand,Classic Cocoa,2023-05-30,42,39
+Arlen Dacey,Australia,Almond Choco,2023-05-30,21,403
+Oliver Grant,Canada,Choco Coated Almonds,2023-05-31,84,511
+Neha Sharma,UK,After Nines,2023-05-31,7,147
+Kaine Padly,New Zealand,Caramel Stuffed Bars,2023-05-31,105,136
+Rohan Mehta,USA,Smooth Silky Salty,2023-05-31,21,401
+Mira Lawson,New Zealand,Manuka Honey Choco,2023-06-01,14,345
+Oby Sorrel,UK,Drinking Coco,2023-06-02,63,539
+Brien Boise,Germany,Classic Cocoa,2023-06-02,175,433
+Daniel Foster,USA,Smooth Silky Salty,2023-06-02,21,453
+Roddy Speechley,Germany,Peanut Butter Cubes,2023-06-02,210,83
+Priya Nair,Canada,Smooth Silky Salty,2023-06-02,126,519
+Kelci Walkden,India,Drinking Coco,2023-06-03,21,270
+Kaine Padly,Germany,Manuka Honey Choco,2023-06-03,126,406
+Oliver Grant,UK,Almond Choco,2023-06-04,126,64
+Gunar Cockshoot,Germany,Spicy Special Slims,2023-06-04,14,286
+Priya Nair,France,Smooth Silky Salty,2023-06-05,70,217
+Arlen Dacey,UK,Drinking Coco,2023-06-05,70,204
+Neha Sharma,France,Spicy Special Slims,2023-06-05,21,501
+Oby Sorrel,Germany,Choco Coated Almonds,2023-06-05,77,92
+Rohan Mehta,France,Almond Choco,2023-06-06,84,251
+Daniel Foster,New Zealand,Smooth Silky Salty,2023-06-06,28,176
+Jehu Rudeforth,Germany,Drinking Coco,2023-06-07,140,30
+Arlen Dacey,UK,Coconut Dream,2023-06-08,210,190
+Jehu Rudeforth,New Zealand,Manuka Honey Choco,2023-06-08,56,487
+Mira Lawson,Australia,Coconut Dream,2023-06-09,77,543
+Neha Sharma,UK,Manuka Honey Choco,2023-06-09,42,79
+Beverie Moffet,France,Hazelnut Crunch,2023-06-09,91,507
+Arlen Dacey,USA,Classic Cocoa,2023-06-10,35,170
+Dotty Strutley,France,After Nines,2023-06-10,35,527
+Liam Carter,Canada,Peanut Butter Cubes,2023-06-12,56,337
+Dotty Strutley,New Zealand,Almond Choco,2023-06-12,28,209
+Oby Sorrel,New Zealand,After Nines,2023-06-12,112,353
+Kaine Padly,Australia,50% Dark Bites,2023-06-13,112,427
+Dotty Strutley,Australia,Choco Coated Almonds,2023-06-14,28,32
+Jehu Rudeforth,New Zealand,Caramel Stuffed Bars,2023-06-14,77,431
+Mira Lawson,UK,50% Dark Bites,2023-06-14,21,241
+Neha Sharma,India,Smooth Silky Salty,2023-06-15,56,539
+Gunar Cockshoot,India,Caramel Stuffed Bars,2023-06-15,105,420
+Priya Nair,UK,99% Dark & Pure,2023-06-16,77,143
+Oliver Grant,Germany,Smooth Silky Salty,2023-06-16,175,416
+Daniel Foster,France,Mint Chip Choco,2023-06-17,56,317
+Liam Carter,Canada,Milk Chocolate Bites,2023-06-17,35,370
+Oby Sorrel,France,Hazelnut Crunch,2023-06-18,14,271
+Rohan Mehta,Canada,Smooth Silky Salty,2023-06-19,140,459
+Rohan Mehta,France,After Nines,2023-06-20,126,326
+Mira Lawson,France,Hazelnut Crunch,2023-06-20,70,459
+Jehu Rudeforth,USA,Peanut Butter Cubes,2023-06-21,126,486
+Arlen Dacey,New Zealand,Berry Fusion,2023-06-21,175,539
+Kaine Padly,New Zealand,Smooth Silky Salty,2023-06-21,7,442
+Kaine Padly,Canada,Classic Cocoa,2023-06-21,210,173
+Jehu Rudeforth,Germany,50% Dark Bites,2023-06-21,77,246
+Jan Morforth,India,Choco Coated Almonds,2023-06-22,84,58
+Rohan Mehta,Germany,Peanut Butter Cubes,2023-06-23,35,344
+Priya Nair,UK,Orange Choco,2023-06-23,105,178
+Neha Sharma,Canada,Orange Choco,2023-06-23,210,528
+Aisha Khan,New Zealand,50% Dark Bites,2023-06-24,112,467
+Kelci Walkden,France,Berry Fusion,2023-06-24,21,110
+Arlen Dacey,New Zealand,Choco Coated Almonds,2023-06-25,14,537
+Roddy Speechley,Australia,99% Dark & Pure,2023-06-26,7,325
+Kaine Padly,USA,Milk Chocolate Bites,2023-06-28,63,232
+Aisha Khan,USA,Mint Chip Choco,2023-06-28,63,513
+Curtice Advani,Canada,Peanut Butter Cubes,2023-06-30,91,63
+Daniel Foster,USA,Coconut Dream,2023-06-30,7,397
+Arlen Dacey,USA,Manuka Honey Choco,2023-07-01,84,545
+Curtice Advani,USA,Coconut Dream,2023-07-01,49,396
+Liam Carter,UK,Smooth Silky Salty,2023-07-02,28,40
+Gunar Cockshoot,France,Coconut Dream,2023-07-02,70,29
+Curtice Advani,France,Almond Choco,2023-07-02,7,422
+Jan Morforth,UK,Berry Fusion,2023-07-03,105,203
+Arlen Dacey,Australia,Hazelnut Crunch,2023-07-03,70,494
+Beverie Moffet,Australia,Peanut Butter Cubes,2023-07-05,140,477
+Roddy Speechley,Germany,Hazelnut Crunch,2023-07-05,84,449
+Beverie Moffet,USA,Peanut Butter Cubes,2023-07-06,21,39
+Roddy Speechley,France,After Nines,2023-07-07,126,436
+Jan Morforth,France,Classic Cocoa,2023-07-08,112,36
+Jan Morforth,UK,Berry Fusion,2023-07-08,84,546
+Rohan Mehta,Australia,Choco Coated Almonds,2023-07-08,112,285
+Kaine Padly,Canada,Hazelnut Crunch,2023-07-09,28,249
+Kaine Padly,France,Drinking Coco,2023-07-09,77,524
+Rohan Mehta,Australia,Classic Cocoa,2023-07-09,14,416
+Gunar Cockshoot,France,After Nines,2023-07-11,49,507
+Oliver Grant,France,Orange Choco,2023-07-11,84,421
+Curtice Advani,India,Manuka Honey Choco,2023-07-12,35,93
+Beverie Moffet,India,Coconut Dream,2023-07-13,35,212
+Jehu Rudeforth,Canada,Coconut Dream,2023-07-15,7,461
+Kelci Walkden,France,Orange Choco,2023-07-15,49,29
+Kelci Walkden,Australia,Smooth Silky Salty,2023-07-15,42,171
+Priya Nair,India,Classic Cocoa,2023-07-16,42,487
+Daniel Foster,India,99% Dark & Pure,2023-07-16,91,64
+Mira Lawson,Germany,After Nines,2023-07-18,21,490
+Kelci Walkden,Canada,Hazelnut Crunch,2023-07-18,112,426
+Daniel Foster,UK,Peanut Butter Cubes,2023-07-18,63,412
+Mira Lawson,Canada,Mint Chip Choco,2023-07-18,175,473
+Oby Sorrel,India,Peanut Butter Cubes,2023-07-19,63,163
+Jehu Rudeforth,UK,Berry Fusion,2023-07-19,28,542
+Oliver Grant,France,Mint Chip Choco,2023-07-20,84,515
+Rohan Mehta,New Zealand,After Nines,2023-07-20,28,492
+Kaine Padly,UK,Manuka Honey Choco,2023-07-20,49,473
+Daniel Foster,UK,99% Dark & Pure,2023-07-20,42,104
+Brien Boise,Canada,Classic Cocoa,2023-07-20,105,493
+Rohan Mehta,France,Berry Fusion,2023-07-21,42,197
+Jehu Rudeforth,USA,Milk Chocolate Bites,2023-07-21,126,139
+Rohan Mehta,USA,Milk Chocolate Bites,2023-07-22,49,91
+Mira Lawson,Canada,Milk Chocolate Bites,2023-07-23,35,315
+Oliver Grant,UK,Spicy Special Slims,2023-07-23,210,359
+Gunar Cockshoot,Australia,Peanut Butter Cubes,2023-07-24,56,436
+Arlen Dacey,New Zealand,Manuka Honey Choco,2023-07-24,210,251
+Priya Nair,India,Spicy Special Slims,2023-07-24,42,410
+Jan Morforth,India,Coconut Dream,2023-07-25,105,157
+Kaine Padly,New Zealand,Caramel Stuffed Bars,2023-07-25,126,138
+Liam Carter,UK,99% Dark & Pure,2023-07-26,42,537
+Kaine Padly,India,Manuka Honey Choco,2023-07-27,42,535
+Kaine Padly,Germany,Drinking Coco,2023-07-27,49,225
+Arlen Dacey,New Zealand,Milk Chocolate Bites,2023-07-27,28,143
+Kaine Padly,USA,Almond Choco,2023-07-27,91,118
+Dotty Strutley,France,Berry Fusion,2023-07-29,91,341
+Beverie Moffet,France,Caramel Stuffed Bars,2023-07-30,84,75
+Rohan Mehta,Germany,Classic Cocoa,2023-07-30,140,157
+Aisha Khan,France,Milk Chocolate Bites,2023-07-30,126,445
+Beverie Moffet,France,Classic Cocoa,2023-07-31,70,199
+Kaine Padly,India,Choco Coated Almonds,2023-08-01,21,372
+Kaine Padly,France,50% Dark Bites,2023-08-01,7,425
+Arlen Dacey,USA,Almond Choco,2023-08-02,49,443
+Rohan Mehta,USA,Coconut Dream,2023-08-03,28,402
+Brien Boise,India,Mint Chip Choco,2023-08-03,21,411
+Kaine Padly,Canada,Classic Cocoa,2023-08-03,105,399
+Kaine Padly,Australia,Drinking Coco,2023-08-03,112,171
+Aisha Khan,Canada,Almond Choco,2023-08-03,63,204
+Dotty Strutley,Australia,Coconut Dream,2023-08-04,91,489
+Kaine Padly,India,Orange Choco,2023-08-05,77,420
+Daniel Foster,France,Hazelnut Crunch,2023-08-06,210,60
+Beverie Moffet,New Zealand,Caramel Stuffed Bars,2023-08-06,126,197
+Priya Nair,India,Almond Choco,2023-08-06,84,49
+Curtice Advani,France,Classic Cocoa,2023-08-07,77,283
+Mira Lawson,UK,Caramel Stuffed Bars,2023-08-07,7,125
+Brien Boise,Germany,Choco Coated Almonds,2023-08-07,210,386
+Aisha Khan,New Zealand,Berry Fusion,2023-08-08,210,277
+Jan Morforth,New Zealand,Classic Cocoa,2023-08-09,21,217
+Kaine Padly,Germany,Manuka Honey Choco,2023-08-09,21,428
+Arlen Dacey,USA,50% Dark Bites,2023-08-09,7,425
+Liam Carter,India,Choco Coated Almonds,2023-08-09,112,197
+Aisha Khan,India,Almond Choco,2023-08-09,42,162
+Gunar Cockshoot,Australia,Milk Chocolate Bites,2023-08-09,21,275
+Liam Carter,Germany,Classic Cocoa,2023-08-10,175,107
+Roddy Speechley,UK,Mint Chip Choco,2023-08-10,63,204
+Oby Sorrel,Australia,99% Dark & Pure,2023-08-10,112,341
+Oby Sorrel,USA,Classic Cocoa,2023-08-10,84,62
+Gunar Cockshoot,France,Caramel Stuffed Bars,2023-08-10,56,259
+Mira Lawson,Germany,50% Dark Bites,2023-08-11,28,434
+Roddy Speechley,France,Caramel Stuffed Bars,2023-08-11,28,510
+Kaine Padly,USA,Milk Chocolate Bites,2023-08-12,91,331
+Gunar Cockshoot,USA,Mint Chip Choco,2023-08-12,105,538
+Gunar Cockshoot,France,Coconut Dream,2023-08-12,105,433
+Curtice Advani,India,50% Dark Bites,2023-08-12,105,21
+Kelci Walkden,France,Mint Chip Choco,2023-08-12,140,306
+Curtice Advani,New Zealand,Manuka Honey Choco,2023-08-13,56,462
+Mira Lawson,France,99% Dark & Pure,2023-08-13,84,325
+Mira Lawson,Canada,Mint Chip Choco,2023-08-13,42,262
+Daniel Foster,Australia,Hazelnut Crunch,2023-08-14,63,464
+Liam Carter,Canada,After Nines,2023-08-15,70,166
+Oby Sorrel,India,Drinking Coco,2023-08-15,77,221
+Gunar Cockshoot,USA,Almond Choco,2023-08-16,91,223
+Liam Carter,UK,Peanut Butter Cubes,2023-08-16,105,343
+Arlen Dacey,India,Peanut Butter Cubes,2023-08-17,70,354
+Beverie Moffet,Australia,Caramel Stuffed Bars,2023-08-18,84,293
+Gunar Cockshoot,Germany,Orange Choco,2023-08-20,70,83
+Neha Sharma,UK,Manuka Honey Choco,2023-08-20,84,261
+Neha Sharma,Germany,Classic Cocoa,2023-08-20,70,452
+Mira Lawson,Canada,Choco Coated Almonds,2023-08-22,56,502
+Rohan Mehta,Germany,Drinking Coco,2023-08-22,56,161
+Mira Lawson,Australia,Milk Chocolate Bites,2023-08-22,49,167
+Aisha Khan,USA,Smooth Silky Salty,2023-08-23,42,91
+Beverie Moffet,Australia,Caramel Stuffed Bars,2023-08-24,35,22
+Jehu Rudeforth,UK,Manuka Honey Choco,2023-08-25,49,60
+Jan Morforth,Germany,Manuka Honey Choco,2023-08-25,112,329
+Neha Sharma,France,Orange Choco,2023-08-25,112,515
+Roddy Speechley,Germany,Choco Coated Almonds,2023-08-25,126,437
+Liam Carter,New Zealand,Orange Choco,2023-08-25,49,330
+Dotty Strutley,UK,Mint Chip Choco,2023-08-26,63,73
+Gunar Cockshoot,Canada,Almond Choco,2023-08-26,210,419
+Beverie Moffet,France,Peanut Butter Cubes,2023-08-28,63,351
+Kaine Padly,India,Drinking Coco,2023-08-28,84,47
+Daniel Foster,Australia,Classic Cocoa,2023-08-29,56,174
+Jehu Rudeforth,New Zealand,Choco Coated Almonds,2023-08-29,126,245
+Dotty Strutley,Canada,99% Dark & Pure,2023-08-30,84,165
+Neha Sharma,UK,Peanut Butter Cubes,2023-08-30,105,158
+Brien Boise,Canada,Peanut Butter Cubes,2023-08-31,28,300
+Priya Nair,India,Coconut Dream,2023-09-01,210,378
+Jehu Rudeforth,Australia,Orange Choco,2023-09-02,140,282
+Priya Nair,USA,Classic Cocoa,2023-09-03,7,137
+Rohan Mehta,Canada,Caramel Stuffed Bars,2023-09-03,105,543
+Mira Lawson,Germany,Choco Coated Almonds,2023-09-04,84,380
+Aisha Khan,Canada,Mint Chip Choco,2023-09-04,70,49
+Dotty Strutley,France,99% Dark & Pure,2023-09-06,28,391
+Dotty Strutley,UK,Orange Choco,2023-09-06,7,507
+Beverie Moffet,Australia,Mint Chip Choco,2023-09-09,84,49
+Mira Lawson,USA,Hazelnut Crunch,2023-09-12,84,481
+Roddy Speechley,Germany,Mint Chip Choco,2023-09-12,28,208
+Roddy Speechley,France,Drinking Coco,2023-09-12,84,474
+Jehu Rudeforth,UK,Spicy Special Slims,2023-09-13,126,101
+Arlen Dacey,Australia,Spicy Special Slims,2023-09-14,63,160
+Neha Sharma,France,Almond Choco,2023-09-16,140,258
+Brien Boise,Australia,Mint Chip Choco,2023-09-16,112,408
+Mira Lawson,India,Coconut Dream,2023-09-17,28,167
+Brien Boise,France,Drinking Coco,2023-09-17,49,175
+Daniel Foster,Australia,After Nines,2023-09-17,63,325
+Curtice Advani,New Zealand,Coconut Dream,2023-09-19,35,359
+Aisha Khan,UK,Classic Cocoa,2023-09-19,70,126
+Jehu Rudeforth,New Zealand,50% Dark Bites,2023-09-19,91,510
+Brien Boise,Germany,Classic Cocoa,2023-09-19,91,64
+Daniel Foster,UK,Orange Choco,2023-09-19,140,232
+Kaine Padly,Canada,Classic Cocoa,2023-09-20,7,500
+Dotty Strutley,France,Smooth Silky Salty,2023-09-20,35,49
+Brien Boise,Germany,After Nines,2023-09-20,42,462
+Kaine Padly,India,Hazelnut Crunch,2023-09-20,112,112
+Jan Morforth,France,Orange Choco,2023-09-21,42,365
+Brien Boise,Germany,Milk Chocolate Bites,2023-09-21,21,61
+Curtice Advani,Australia,Orange Choco,2023-09-22,126,176
+Kaine Padly,USA,Hazelnut Crunch,2023-09-22,7,82
+Liam Carter,UK,Classic Cocoa,2023-09-22,140,140
+Arlen Dacey,Australia,Milk Chocolate Bites,2023-09-22,42,107
+Rohan Mehta,Australia,Mint Chip Choco,2023-09-23,77,340
+Neha Sharma,France,Spicy Special Slims,2023-09-23,49,344
+Priya Nair,India,Hazelnut Crunch,2023-09-24,14,259
+Arlen Dacey,USA,Caramel Stuffed Bars,2023-09-24,14,48
+Daniel Foster,Canada,Hazelnut Crunch,2023-09-24,56,457
+Rohan Mehta,Australia,99% Dark & Pure,2023-09-25,112,413
+Curtice Advani,New Zealand,Classic Cocoa,2023-09-25,56,518
+Curtice Advani,France,Drinking Coco,2023-09-25,21,354
+Jehu Rudeforth,Australia,50% Dark Bites,2023-09-25,56,112
+Gunar Cockshoot,France,Classic Cocoa,2023-09-25,70,329
+Oliver Grant,UK,Berry Fusion,2023-09-26,49,507
+Kaine Padly,Australia,Orange Choco,2023-09-26,7,196
+Curtice Advani,France,Orange Choco,2023-09-27,56,492
+Jehu Rudeforth,Australia,Caramel Stuffed Bars,2023-09-27,126,481
+Mira Lawson,USA,Almond Choco,2023-09-27,84,155
+Roddy Speechley,Australia,Mint Chip Choco,2023-09-28,42,442
+Curtice Advani,Canada,Peanut Butter Cubes,2023-09-28,175,416
+Beverie Moffet,USA,Peanut Butter Cubes,2023-09-29,126,152
+Kelci Walkden,UK,Hazelnut Crunch,2023-09-30,126,530
+Beverie Moffet,Germany,Milk Chocolate Bites,2023-10-02,28,257
+Dotty Strutley,Germany,Almond Choco,2023-10-03,91,465
+Priya Nair,New Zealand,Peanut Butter Cubes,2023-10-03,14,54
+Dotty Strutley,Germany,Choco Coated Almonds,2023-10-03,105,373
+Jan Morforth,Australia,Milk Chocolate Bites,2023-10-03,21,117
+Liam Carter,USA,Coconut Dream,2023-10-03,210,386
+Jehu Rudeforth,Australia,Spicy Special Slims,2023-10-04,105,126
+Curtice Advani,USA,Hazelnut Crunch,2023-10-04,21,312
+Priya Nair,UK,Peanut Butter Cubes,2023-10-04,91,360
+Dotty Strutley,India,Hazelnut Crunch,2023-10-05,21,500
+Jan Morforth,Canada,Milk Chocolate Bites,2023-10-05,7,261
+Brien Boise,Germany,Peanut Butter Cubes,2023-10-05,91,410
+Oby Sorrel,UK,50% Dark Bites,2023-10-06,112,54
+Curtice Advani,India,Berry Fusion,2023-10-07,105,253
+Rohan Mehta,Germany,Coconut Dream,2023-10-08,210,317
+Neha Sharma,Germany,Berry Fusion,2023-10-09,175,337
+Kaine Padly,USA,Choco Coated Almonds,2023-10-10,112,194
+Arlen Dacey,New Zealand,Berry Fusion,2023-10-12,91,543
+Arlen Dacey,New Zealand,Classic Cocoa,2023-10-13,91,243
+Daniel Foster,New Zealand,Coconut Dream,2023-10-13,84,438
+Mira Lawson,Canada,Manuka Honey Choco,2023-10-13,7,385
+Gunar Cockshoot,Canada,99% Dark & Pure,2023-10-14,91,334
+Curtice Advani,UK,Spicy Special Slims,2023-10-14,175,321
+Kelci Walkden,India,Spicy Special Slims,2023-10-15,28,154
+Curtice Advani,UK,Choco Coated Almonds,2023-10-16,105,358
+Kelci Walkden,France,Manuka Honey Choco,2023-10-16,7,496
+Daniel Foster,New Zealand,99% Dark & Pure,2023-10-16,210,311
+Oby Sorrel,UK,Manuka Honey Choco,2023-10-17,56,248
+Beverie Moffet,Canada,Spicy Special Slims,2023-10-17,49,313
+Jan Morforth,New Zealand,Mint Chip Choco,2023-10-17,28,201
+Beverie Moffet,New Zealand,Caramel Stuffed Bars,2023-10-18,49,507
+Brien Boise,France,Orange Choco,2023-10-19,7,430
+Jehu Rudeforth,France,Hazelnut Crunch,2023-10-20,140,372
+Rohan Mehta,France,Milk Chocolate Bites,2023-10-20,42,485
+Dotty Strutley,India,Berry Fusion,2023-10-21,21,453
+Aisha Khan,Canada,Coconut Dream,2023-10-23,140,495
+Kaine Padly,New Zealand,Spicy Special Slims,2023-10-23,35,20
+Mira Lawson,Germany,After Nines,2023-10-24,63,101
+Roddy Speechley,New Zealand,50% Dark Bites,2023-10-25,126,462
+Oliver Grant,Germany,After Nines,2023-10-25,140,314
+Oby Sorrel,India,After Nines,2023-10-26,140,198
+Roddy Speechley,Australia,Milk Chocolate Bites,2023-10-27,175,215
+Oliver Grant,Germany,After Nines,2023-10-28,112,304
+Jan Morforth,India,Manuka Honey Choco,2023-10-28,21,389
+Kaine Padly,New Zealand,Almond Choco,2023-11-01,91,406
+Brien Boise,Germany,Mint Chip Choco,2023-11-01,14,123
+Arlen Dacey,New Zealand,Mint Chip Choco,2023-11-01,175,422
+Oby Sorrel,Canada,Spicy Special Slims,2023-11-02,70,487
+Beverie Moffet,Canada,Milk Chocolate Bites,2023-11-02,84,129
+Dotty Strutley,France,Berry Fusion,2023-11-03,175,475
+Daniel Foster,USA,Manuka Honey Choco,2023-11-03,105,434
+Jan Morforth,Australia,Orange Choco,2023-11-03,140,266
+Dotty Strutley,USA,Choco Coated Almonds,2023-11-03,84,467
+Gunar Cockshoot,New Zealand,Milk Chocolate Bites,2023-11-03,56,200
+Daniel Foster,USA,Smooth Silky Salty,2023-11-05,84,246
+Oliver Grant,India,Smooth Silky Salty,2023-11-06,126,40
+Arlen Dacey,Canada,After Nines,2023-11-06,105,455
+Aisha Khan,New Zealand,Hazelnut Crunch,2023-11-07,14,397
+Oliver Grant,France,Coconut Dream,2023-11-07,175,180
+Daniel Foster,India,Manuka Honey Choco,2023-11-07,140,453
+Neha Sharma,India,Peanut Butter Cubes,2023-11-07,210,151
+Aisha Khan,Australia,Milk Chocolate Bites,2023-11-08,70,301
+Kelci Walkden,New Zealand,Classic Cocoa,2023-11-08,91,209
+Jan Morforth,USA,After Nines,2023-11-08,28,70
+Dotty Strutley,India,Almond Choco,2023-11-09,35,186
+Priya Nair,India,Mint Chip Choco,2023-11-09,91,66
+Kelci Walkden,New Zealand,Spicy Special Slims,2023-11-09,42,426
+Jehu Rudeforth,France,Choco Coated Almonds,2023-11-10,210,494
+Curtice Advani,India,Berry Fusion,2023-11-10,35,476
+Arlen Dacey,USA,50% Dark Bites,2023-11-10,28,513
+Arlen Dacey,New Zealand,99% Dark & Pure,2023-11-10,70,415
+Liam Carter,New Zealand,Mint Chip Choco,2023-11-11,140,417
+Dotty Strutley,Canada,Choco Coated Almonds,2023-11-12,70,539
+Mira Lawson,USA,Orange Choco,2023-11-12,77,420
+Kelci Walkden,Canada,Orange Choco,2023-11-13,126,88
+Beverie Moffet,New Zealand,After Nines,2023-11-14,105,352
+Oby Sorrel,Australia,Hazelnut Crunch,2023-11-17,63,397
+Kaine Padly,UK,Drinking Coco,2023-11-18,70,234
+Roddy Speechley,India,99% Dark & Pure,2023-11-18,21,36
+Priya Nair,USA,Caramel Stuffed Bars,2023-11-18,42,236
+Oby Sorrel,Germany,Drinking Coco,2023-11-18,105,72
+Priya Nair,USA,Peanut Butter Cubes,2023-11-18,42,45
+Oliver Grant,India,99% Dark & Pure,2023-11-19,140,211
+Jehu Rudeforth,New Zealand,Coconut Dream,2023-11-19,35,112
+Priya Nair,New Zealand,Drinking Coco,2023-11-19,91,386
+Beverie Moffet,Australia,Peanut Butter Cubes,2023-11-19,42,469
+Arlen Dacey,USA,Mint Chip Choco,2023-11-19,175,205
+Roddy Speechley,Canada,Choco Coated Almonds,2023-11-20,56,332
+Priya Nair,Germany,Choco Coated Almonds,2023-11-22,42,204
+Beverie Moffet,France,Mint Chip Choco,2023-11-23,21,310
+Curtice Advani,Germany,Choco Coated Almonds,2023-11-23,210,272
+Gunar Cockshoot,Australia,After Nines,2023-11-24,84,339
+Aisha Khan,Germany,Choco Coated Almonds,2023-11-25,7,543
+Beverie Moffet,USA,Milk Chocolate Bites,2023-11-25,140,40
+Kelci Walkden,India,Hazelnut Crunch,2023-11-25,84,202
+Neha Sharma,France,Hazelnut Crunch,2023-11-26,70,411
+Liam Carter,UK,Caramel Stuffed Bars,2023-11-27,21,357
+Arlen Dacey,Australia,Peanut Butter Cubes,2023-11-28,70,246
+Dotty Strutley,New Zealand,After Nines,2023-11-28,84,248
+Gunar Cockshoot,France,Orange Choco,2023-11-30,42,28
+Arlen Dacey,UK,Hazelnut Crunch,2023-11-30,35,30
+Oliver Grant,UK,Hazelnut Crunch,2023-11-30,49,468
+Oliver Grant,USA,Caramel Stuffed Bars,2023-11-30,28,320
+Dotty Strutley,Germany,Choco Coated Almonds,2023-11-30,91,282
+Curtice Advani,USA,Orange Choco,2023-12-01,84,506
+Kelci Walkden,India,Smooth Silky Salty,2023-12-01,70,228
+Kelci Walkden,UK,Mint Chip Choco,2023-12-02,77,36
+Roddy Speechley,France,Coconut Dream,2023-12-02,28,441
+Rohan Mehta,India,Choco Coated Almonds,2023-12-02,42,507
+Jan Morforth,USA,Drinking Coco,2023-12-03,28,380
+Jehu Rudeforth,Canada,Smooth Silky Salty,2023-12-03,140,392
+Priya Nair,France,Mint Chip Choco,2023-12-03,35,84
+Brien Boise,France,Choco Coated Almonds,2023-12-04,140,491
+Jehu Rudeforth,USA,Peanut Butter Cubes,2023-12-04,7,86
+Jan Morforth,New Zealand,50% Dark Bites,2023-12-04,112,410
+Aisha Khan,USA,Choco Coated Almonds,2023-12-04,70,396
+Mira Lawson,USA,Caramel Stuffed Bars,2023-12-04,210,43
+Gunar Cockshoot,Canada,Peanut Butter Cubes,2023-12-05,126,157
+Curtice Advani,USA,Spicy Special Slims,2023-12-05,105,137
+Beverie Moffet,Germany,Milk Chocolate Bites,2023-12-05,63,94
+Kaine Padly,India,Hazelnut Crunch,2023-12-07,105,515
+Gunar Cockshoot,USA,Spicy Special Slims,2023-12-09,140,541
+Daniel Foster,Canada,Berry Fusion,2023-12-10,63,104
+Rohan Mehta,UK,Drinking Coco,2023-12-10,175,107
+Brien Boise,New Zealand,Peanut Butter Cubes,2023-12-10,28,480
+Kaine Padly,Germany,Almond Choco,2023-12-11,105,340
+Oby Sorrel,USA,Hazelnut Crunch,2023-12-12,126,43
+Daniel Foster,USA,Almond Choco,2023-12-12,175,57
+Priya Nair,Germany,Coconut Dream,2023-12-12,56,367
+Beverie Moffet,France,Coconut Dream,2023-12-13,14,180
+Priya Nair,Canada,Caramel Stuffed Bars,2023-12-13,70,448
+Daniel Foster,Australia,Caramel Stuffed Bars,2023-12-13,91,307
+Beverie Moffet,UK,Choco Coated Almonds,2023-12-14,210,109
+Aisha Khan,France,Smooth Silky Salty,2023-12-14,175,275
+Kaine Padly,India,Choco Coated Almonds,2023-12-14,105,514
+Roddy Speechley,France,Orange Choco,2023-12-15,49,43
+Mira Lawson,France,Almond Choco,2023-12-15,56,171
+Rohan Mehta,Australia,Hazelnut Crunch,2023-12-16,112,50
+Curtice Advani,Germany,After Nines,2023-12-16,105,64
+Beverie Moffet,France,Milk Chocolate Bites,2023-12-16,175,144
+Arlen Dacey,Germany,Spicy Special Slims,2023-12-16,70,106
+Oby Sorrel,Canada,Classic Cocoa,2023-12-18,105,506
+Mira Lawson,France,Spicy Special Slims,2023-12-19,175,472
+Jan Morforth,Germany,Choco Coated Almonds,2023-12-19,35,66
+Arlen Dacey,France,Peanut Butter Cubes,2023-12-19,210,117
+Jehu Rudeforth,Canada,Berry Fusion,2023-12-19,28,316
+Mira Lawson,New Zealand,Classic Cocoa,2023-12-20,175,176
+Neha Sharma,Germany,Smooth Silky Salty,2023-12-20,42,345
+Liam Carter,Australia,99% Dark & Pure,2023-12-22,49,425
+Aisha Khan,USA,Manuka Honey Choco,2023-12-22,210,198
+Jehu Rudeforth,New Zealand,Classic Cocoa,2023-12-22,70,376
+Arlen Dacey,New Zealand,Coconut Dream,2023-12-23,21,165
+Jehu Rudeforth,UK,After Nines,2023-12-23,70,101
+Beverie Moffet,USA,Drinking Coco,2023-12-23,112,537
+Aisha Khan,Australia,Caramel Stuffed Bars,2023-12-23,140,117
+Daniel Foster,Canada,Mint Chip Choco,2023-12-26,112,129
+Kaine Padly,USA,Berry Fusion,2023-12-27,14,92
+Dotty Strutley,France,99% Dark & Pure,2023-12-27,63,234
+Roddy Speechley,UK,Orange Choco,2023-12-28,77,72
+Gunar Cockshoot,New Zealand,Berry Fusion,2023-12-28,7,404
+Priya Nair,France,Mint Chip Choco,2023-12-29,21,51
+Liam Carter,Germany,Mint Chip Choco,2023-12-29,35,231
+Aisha Khan,Germany,Orange Choco,2023-12-29,63,139
+Aisha Khan,New Zealand,50% Dark Bites,2023-12-30,21,184
+Jehu Rudeforth,New Zealand,Orange Choco,2023-12-30,35,214
+Priya Nair,India,Berry Fusion,2023-12-30,140,140
+Kaine Padly,Germany,50% Dark Bites,2023-12-31,70,476
